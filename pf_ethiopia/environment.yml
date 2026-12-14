@@ -15,8 +15,10 @@ dependencies:
   - matplotlib
   - r-base
   - r-tidyverse
-  - r-remotes
+  - r-knitr
   - r-igraph
   - bioconductor-dada2
+  - r-moire
+  - r-dcifer
   - quarto
-# moire et dcifer ne sont pas sur Bioconda, voir README.md pour l'installation.
+  - snakemake

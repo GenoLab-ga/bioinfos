@@ -28,10 +28,7 @@ Les FASTQ ne sont pas versionnés. Ils se retéléchargent avec `scripts/downloa
     mamba env create -f environment.yml
     conda activate pf_ethiopia
 
-Les packages R `moire` et `dcifer` ne sont pas disponibles sur Bioconda et s'installent depuis leurs dépôts :
-
-    Rscript -e 'remotes::install_github("EPPIcenter/moire")'
-    Rscript -e 'install.packages("dcifer")'
+Les packages R `moire` et `dcifer` sont disponibles sur Bioconda (`r-moire`, `r-dcifer`) et sont inclus dans `environment.yml`.
 
 ## Seuils
 
