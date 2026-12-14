@@ -1,0 +1,27 @@
+nohup: les entrées sont ignorées
+
+Attachement du package : ‘dplyr’
+
+Les objets suivants sont masqués depuis ‘package:stats’:
+
+    filter, lag
+
+Les objets suivants sont masqués depuis ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+accord exact des COI médianes : 82.6 %
+accord à +/- 1 : 99.4 %
+accord monoclonal / polyclonal : 85.7 %
+Spearman des COI moyennes : 0.841 
+polyclonaux graine 1 : 164 | graine 2 : 164 / 363 
+
+Échantillons discordants : 52 
+nb de loci genotypés chez les discordants :
+
+ 5  6  8  9 
+ 2  3  1 46 
+COI médiane (graine 1) chez les discordants :
+
+ 1  2 
+26 26 

@@ -1,0 +1,369 @@
+sample	collection_date	geo_loc_name	host	isolate	isolation_source	sample_type
+SAMN59739372	2024-01-08	Ethiopia:Afar	Homo sapiens	AFWO3437	Ethiopia	DBS
+SAMN59739373	2024-01-08	Ethiopia:Afar	Homo sapiens	AFWO3433	Ethiopia	DBS
+SAMN59739374	2024-01-08	Ethiopia:Afar	Homo sapiens	AFWO3434	Ethiopia	DBS
+SAMN59739375	2024-01-08	Ethiopia:Afar	Homo sapiens	AFWO3435	Ethiopia	DBS
+SAMN59739376	2024-01-08	Ethiopia:Afar	Homo sapiens	AFWO3436	Ethiopia	DBS
+SAMN59739377	2024-01-08	Ethiopia:Afar	Homo sapiens	AFWO3438	Ethiopia	DBS
+SAMN59739378	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030929	Ethiopia	DBS
+SAMN59739379	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030930	Ethiopia	DBS
+SAMN59739380	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030931	Ethiopia	DBS
+SAMN59739381	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030933	Ethiopia	DBS
+SAMN59739382	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030934	Ethiopia	DBS
+SAMN59739383	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030935	Ethiopia	DBS
+SAMN59739384	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030936	Ethiopia	DBS
+SAMN59739385	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030940	Ethiopia	DBS
+SAMN59739386	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030946	Ethiopia	DBS
+SAMN59739387	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030948	Ethiopia	DBS
+SAMN59739388	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030950	Ethiopia	DBS
+SAMN59739389	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030955	Ethiopia	DBS
+SAMN59739390	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030961	Ethiopia	DBS
+SAMN59739391	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030962	Ethiopia	DBS
+SAMN59739392	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030964	Ethiopia	DBS
+SAMN59739393	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030966	Ethiopia	DBS
+SAMN59739394	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030967	Ethiopia	DBS
+SAMN59739395	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030968	Ethiopia	DBS
+SAMN59739396	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030971	Ethiopia	DBS
+SAMN59739397	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030975	Ethiopia	DBS
+SAMN59739398	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030976	Ethiopia	DBS
+SAMN59739399	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030980	Ethiopia	DBS
+SAMN59739400	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030981	Ethiopia	DBS
+SAMN59739401	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030982	Ethiopia	DBS
+SAMN59739402	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030983	Ethiopia	DBS
+SAMN59739403	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030985	Ethiopia	DBS
+SAMN59739404	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030989	Ethiopia	DBS
+SAMN59739405	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030992	Ethiopia	DBS
+SAMN59739406	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030994	Ethiopia	DBS
+SAMN59739407	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030995	Ethiopia	DBS
+SAMN59739408	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030996	Ethiopia	DBS
+SAMN59739409	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman031004	Ethiopia	DBS
+SAMN59739410	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman031006	Ethiopia	DBS
+SAMN59739411	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman031011	Ethiopia	DBS
+SAMN59739412	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman031017	Ethiopia	DBS
+SAMN59739413	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman031019	Ethiopia	DBS
+SAMN59739414	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman031020	Ethiopia	DBS
+SAMN59739415	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030937	Ethiopia	DBS
+SAMN59739416	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030963	Ethiopia	DBS
+SAMN59739417	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman031008	Ethiopia	DBS
+SAMN59739418	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030938	Ethiopia	DBS
+SAMN59739419	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030997	Ethiopia	DBS
+SAMN59739420	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman031005	Ethiopia	DBS
+SAMN59739421	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030978	Ethiopia	DBS
+SAMN59739422	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030942	Ethiopia	DBS
+SAMN59739423	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030986	Ethiopia	DBS
+SAMN59739424	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030987	Ethiopia	DBS
+SAMN59739425	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030956	Ethiopia	DBS
+SAMN59739426	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030941	Ethiopia	DBS
+SAMN59739427	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030947	Ethiopia	DBS
+SAMN59739428	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030998	Ethiopia	DBS
+SAMN59739429	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman031000	Ethiopia	DBS
+SAMN59739430	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030949	Ethiopia	DBS
+SAMN59739431	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030958	Ethiopia	DBS
+SAMN59739432	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030984	Ethiopia	DBS
+SAMN59739433	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030993	Ethiopia	DBS
+SAMN59739434	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030951	Ethiopia	DBS
+SAMN59739435	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030979	Ethiopia	DBS
+SAMN59739436	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030999	Ethiopia	DBS
+SAMN59739437	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman031010	Ethiopia	DBS
+SAMN59739438	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030991	Ethiopia	DBS
+SAMN59739439	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman031001	Ethiopia	DBS
+SAMN59739440	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman031016	Ethiopia	DBS
+SAMN59739441	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030945	Ethiopia	DBS
+SAMN59739442	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030953	Ethiopia	DBS
+SAMN59739443	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030959	Ethiopia	DBS
+SAMN59739444	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030960	Ethiopia	DBS
+SAMN59739445	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030977	Ethiopia	DBS
+SAMN59739446	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030932	Ethiopia	DBS
+SAMN59739447	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030939	Ethiopia	DBS
+SAMN59739448	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030943	Ethiopia	DBS
+SAMN59739449	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030944	Ethiopia	DBS
+SAMN59739450	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030952	Ethiopia	DBS
+SAMN59739451	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030954	Ethiopia	DBS
+SAMN59739452	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030969	Ethiopia	DBS
+SAMN59739453	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030970	Ethiopia	DBS
+SAMN59739454	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030972	Ethiopia	DBS
+SAMN59739455	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030973	Ethiopia	DBS
+SAMN59739456	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030988	Ethiopia	DBS
+SAMN59739457	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030990	Ethiopia	DBS
+SAMN59739458	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman031007	Ethiopia	DBS
+SAMN59739459	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman031009	Ethiopia	DBS
+SAMN59739460	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman031012	Ethiopia	DBS
+SAMN59739461	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman031013	Ethiopia	DBS
+SAMN59739462	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman031014	Ethiopia	DBS
+SAMN59739463	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman031018	Ethiopia	DBS
+SAMN59739464	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030965	Ethiopia	DBS
+SAMN59739465	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030974	Ethiopia	DBS
+SAMN59739466	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman031002	Ethiopia	DBS
+SAMN59739467	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman031003	Ethiopia	DBS
+SAMN59739468	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman031015	Ethiopia	DBS
+SAMN59739469	2024-01-08	Ethiopia:Amhara	Homo sapiens	aman030957	Ethiopia	DBS
+SAMN59739470	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMJI031343	Ethiopia	DBS
+SAMN59739471	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMJI031344	Ethiopia	DBS
+SAMN59739472	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMJI031342	Ethiopia	DBS
+SAMN59739473	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMJI031341	Ethiopia	DBS
+SAMN59739474	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMJI031333	Ethiopia	DBS
+SAMN59739475	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMJI031334	Ethiopia	DBS
+SAMN59739476	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMJI031335	Ethiopia	DBS
+SAMN59739477	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMJI031336	Ethiopia	DBS
+SAMN59739478	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMJI031337	Ethiopia	DBS
+SAMN59739479	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMJI031338	Ethiopia	DBS
+SAMN59739480	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMJI031339	Ethiopia	DBS
+SAMN59739481	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMJI031340	Ethiopia	DBS
+SAMN59739482	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMHA4855	Ethiopia	DBS
+SAMN59739483	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMHA1701	Ethiopia	DBS
+SAMN59739484	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMHA1702	Ethiopia	DBS
+SAMN59739485	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMHA1703	Ethiopia	DBS
+SAMN59739486	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMHA1704	Ethiopia	DBS
+SAMN59739487	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMHA1705	Ethiopia	DBS
+SAMN59739488	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMHA1706	Ethiopia	DBS
+SAMN59739489	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMHA1707	Ethiopia	DBS
+SAMN59739490	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMHA1708	Ethiopia	DBS
+SAMN59739491	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMHA4853	Ethiopia	DBS
+SAMN59739492	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMHA4854	Ethiopia	DBS
+SAMN59739493	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMHA4856	Ethiopia	DBS
+SAMN59739494	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMHA4857	Ethiopia	DBS
+SAMN59739495	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMWO031586	Ethiopia	DBS
+SAMN59739496	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMWO031585	Ethiopia	DBS
+SAMN59739497	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMWO031582	Ethiopia	DBS
+SAMN59739498	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMWO031583	Ethiopia	DBS
+SAMN59739499	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMWO031584	Ethiopia	DBS
+SAMN59739500	2024-01-08	Ethiopia:Amhara	Homo sapiens	AMWO031587	Ethiopia	DBS
+SAMN59739501	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	dile6074	Ethiopia	DBS
+SAMN59739502	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	dile6076	Ethiopia	DBS
+SAMN59739503	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	dile6079	Ethiopia	DBS
+SAMN59739504	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	dile6080	Ethiopia	DBS
+SAMN59739505	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	dile6081	Ethiopia	DBS
+SAMN59739506	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	dile6082	Ethiopia	DBS
+SAMN59739507	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	dile6083	Ethiopia	DBS
+SAMN59739508	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	dile6084	Ethiopia	DBS
+SAMN59739509	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	dile6085	Ethiopia	DBS
+SAMN59739510	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	dile6086	Ethiopia	DBS
+SAMN59739511	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	dile6087	Ethiopia	DBS
+SAMN59739512	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	dile6088	Ethiopia	DBS
+SAMN59739513	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	dile6089	Ethiopia	DBS
+SAMN59739514	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	dile6090	Ethiopia	DBS
+SAMN59739515	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	dile6091	Ethiopia	DBS
+SAMN59739516	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	dile6092	Ethiopia	DBS
+SAMN59739517	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	dile6093	Ethiopia	DBS
+SAMN59739518	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	dile6094	Ethiopia	DBS
+SAMN59739519	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	dile6095	Ethiopia	DBS
+SAMN59739520	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	dile6096	Ethiopia	DBS
+SAMN59739521	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	dile6097	Ethiopia	DBS
+SAMN59739522	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	dile6098	Ethiopia	DBS
+SAMN59739523	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	dile6099	Ethiopia	DBS
+SAMN59739524	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	dile6071	Ethiopia	DBS
+SAMN59739525	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	dile6072	Ethiopia	DBS
+SAMN59739526	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	dile6073	Ethiopia	DBS
+SAMN59739527	2024-01-08	Ethiopia:Gambela	Homo sapiens	GAAB2301	Ethiopia	DBS
+SAMN59739528	2024-01-08	Ethiopia:Gambela	Homo sapiens	GAAB2302	Ethiopia	DBS
+SAMN59739529	2024-01-08	Ethiopia:Gambela	Homo sapiens	GAAB2303	Ethiopia	DBS
+SAMN59739530	2024-01-08	Ethiopia:Gambela	Homo sapiens	GAAB2304	Ethiopia	DBS
+SAMN59739531	2024-01-08	Ethiopia:Gambela	Homo sapiens	GAAB2305	Ethiopia	DBS
+SAMN59739532	2024-01-08	Ethiopia:Gambela	Homo sapiens	GAAB2306	Ethiopia	DBS
+SAMN59739533	2024-01-08	Ethiopia:Gambela	Homo sapiens	GAAB2307	Ethiopia	DBS
+SAMN59739534	2024-01-08	Ethiopia:Gambela	Homo sapiens	GAAB2308	Ethiopia	DBS
+SAMN59739535	2024-01-08	Ethiopia:Gambela	Homo sapiens	GAAB2309	Ethiopia	DBS
+SAMN59739536	2024-01-08	Ethiopia:Gambela	Homo sapiens	GAAB2310	Ethiopia	DBS
+SAMN59739537	2024-01-08	Ethiopia:Gambela	Homo sapiens	GAAB2311	Ethiopia	DBS
+SAMN59739538	2024-01-08	Ethiopia:Gambela	Homo sapiens	GAAB2312	Ethiopia	DBS
+SAMN59739539	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1541	Ethiopia	DBS
+SAMN59739540	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1542	Ethiopia	DBS
+SAMN59739541	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1561	Ethiopia	DBS
+SAMN59739542	2024-01-08	Ethiopia:South Region	Homo sapiens	SNDI071886	Ethiopia	DBS
+SAMN59739543	2024-01-08	Ethiopia:South Region	Homo sapiens	SNDI071887	Ethiopia	DBS
+SAMN59739544	2024-01-08	Ethiopia:South Region	Homo sapiens	SNDI071888	Ethiopia	DBS
+SAMN59739545	2024-01-08	Ethiopia:South Region	Homo sapiens	SNDI071889	Ethiopia	DBS
+SAMN59739546	2024-01-08	Ethiopia:South Region	Homo sapiens	SNDI071891	Ethiopia	DBS
+SAMN59739547	2024-01-08	Ethiopia:South Region	Homo sapiens	SNDI071893	Ethiopia	DBS
+SAMN59739548	2024-01-08	Ethiopia:South Region	Homo sapiens	SNDI071894	Ethiopia	DBS
+SAMN59739549	2024-01-08	Ethiopia:South Region	Homo sapiens	SNDI071895	Ethiopia	DBS
+SAMN59739550	2024-01-08	Ethiopia:South Region	Homo sapiens	SNDI071896	Ethiopia	DBS
+SAMN59739551	2024-01-08	Ethiopia:South Region	Homo sapiens	SNDI071898	Ethiopia	DBS
+SAMN59739552	2024-01-08	Ethiopia:South Region	Homo sapiens	SNDI071899	Ethiopia	DBS
+SAMN59739553	2024-01-08	Ethiopia:South Region	Homo sapiens	SNDI071900	Ethiopia	DBS
+SAMN59739554	2024-01-08	Ethiopia:South Region	Homo sapiens	SNDI071901	Ethiopia	DBS
+SAMN59739555	2024-01-08	Ethiopia:South Region	Homo sapiens	SNDI071902	Ethiopia	DBS
+SAMN59739556	2024-01-08	Ethiopia:South Region	Homo sapiens	SNDI071903	Ethiopia	DBS
+SAMN59739557	2024-01-08	Ethiopia:South Region	Homo sapiens	SNDI071904	Ethiopia	DBS
+SAMN59739558	2024-01-08	Ethiopia:South Region	Homo sapiens	SNDI071905	Ethiopia	DBS
+SAMN59739559	2024-01-08	Ethiopia:South Region	Homo sapiens	SNDI071906	Ethiopia	DBS
+SAMN59739560	2024-01-08	Ethiopia:South Region	Homo sapiens	SNDI071907	Ethiopia	DBS
+SAMN59739561	2024-01-08	Ethiopia:South Region	Homo sapiens	SNDI071908	Ethiopia	DBS
+SAMN59739562	2024-01-08	Ethiopia:South Region	Homo sapiens	SNDI071909	Ethiopia	DBS
+SAMN59739563	2024-01-08	Ethiopia:South Region	Homo sapiens	SNDI071910	Ethiopia	DBS
+SAMN59739564	2024-01-08	Ethiopia:South Region	Homo sapiens	SNDI071892	Ethiopia	DBS
+SAMN59739565	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1554	Ethiopia	DBS
+SAMN59739566	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1502	Ethiopia	DBS
+SAMN59739567	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1503	Ethiopia	DBS
+SAMN59739568	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1504	Ethiopia	DBS
+SAMN59739569	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1506	Ethiopia	DBS
+SAMN59739570	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1507	Ethiopia	DBS
+SAMN59739571	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1508	Ethiopia	DBS
+SAMN59739572	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1509	Ethiopia	DBS
+SAMN59739573	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1510	Ethiopia	DBS
+SAMN59739574	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1513	Ethiopia	DBS
+SAMN59739575	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1514	Ethiopia	DBS
+SAMN59739576	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1515	Ethiopia	DBS
+SAMN59739577	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1516	Ethiopia	DBS
+SAMN59739578	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1517	Ethiopia	DBS
+SAMN59739579	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1518	Ethiopia	DBS
+SAMN59739580	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1519	Ethiopia	DBS
+SAMN59739581	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1520	Ethiopia	DBS
+SAMN59739582	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1524	Ethiopia	DBS
+SAMN59739583	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1525	Ethiopia	DBS
+SAMN59739584	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1526	Ethiopia	DBS
+SAMN59739585	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1528	Ethiopia	DBS
+SAMN59739586	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1534	Ethiopia	DBS
+SAMN59739587	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1536	Ethiopia	DBS
+SAMN59739588	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1537	Ethiopia	DBS
+SAMN59739589	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1538	Ethiopia	DBS
+SAMN59739590	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1539	Ethiopia	DBS
+SAMN59739591	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1545	Ethiopia	DBS
+SAMN59739592	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1550	Ethiopia	DBS
+SAMN59739593	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1551	Ethiopia	DBS
+SAMN59739594	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1555	Ethiopia	DBS
+SAMN59739595	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1557	Ethiopia	DBS
+SAMN59739596	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1563	Ethiopia	DBS
+SAMN59739597	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1565	Ethiopia	DBS
+SAMN59739598	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1568	Ethiopia	DBS
+SAMN59739599	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1571	Ethiopia	DBS
+SAMN59739600	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1573	Ethiopia	DBS
+SAMN59739601	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1574	Ethiopia	DBS
+SAMN59739602	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1575	Ethiopia	DBS
+SAMN59739603	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1577	Ethiopia	DBS
+SAMN59739604	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1579	Ethiopia	DBS
+SAMN59739605	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1581	Ethiopia	DBS
+SAMN59739606	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1582	Ethiopia	DBS
+SAMN59739607	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1583	Ethiopia	DBS
+SAMN59739608	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1584	Ethiopia	DBS
+SAMN59739609	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1586	Ethiopia	DBS
+SAMN59739610	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1588	Ethiopia	DBS
+SAMN59739611	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1590	Ethiopia	DBS
+SAMN59739612	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1592	Ethiopia	DBS
+SAMN59739613	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1505	Ethiopia	DBS
+SAMN59739614	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1512	Ethiopia	DBS
+SAMN59739615	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1521	Ethiopia	DBS
+SAMN59739616	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1522	Ethiopia	DBS
+SAMN59739617	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1527	Ethiopia	DBS
+SAMN59739618	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1529	Ethiopia	DBS
+SAMN59739619	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1530	Ethiopia	DBS
+SAMN59739620	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1532	Ethiopia	DBS
+SAMN59739621	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1533	Ethiopia	DBS
+SAMN59739622	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1535	Ethiopia	DBS
+SAMN59739623	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1544	Ethiopia	DBS
+SAMN59739624	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1546	Ethiopia	DBS
+SAMN59739625	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1547	Ethiopia	DBS
+SAMN59739626	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1548	Ethiopia	DBS
+SAMN59739627	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1558	Ethiopia	DBS
+SAMN59739628	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1559	Ethiopia	DBS
+SAMN59739629	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1562	Ethiopia	DBS
+SAMN59739630	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1566	Ethiopia	DBS
+SAMN59739631	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1567	Ethiopia	DBS
+SAMN59739632	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1569	Ethiopia	DBS
+SAMN59739633	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1570	Ethiopia	DBS
+SAMN59739634	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1572	Ethiopia	DBS
+SAMN59739635	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1576	Ethiopia	DBS
+SAMN59739636	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1578	Ethiopia	DBS
+SAMN59739637	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1585	Ethiopia	DBS
+SAMN59739638	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1587	Ethiopia	DBS
+SAMN59739639	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1589	Ethiopia	DBS
+SAMN59739640	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1591	Ethiopia	DBS
+SAMN59739641	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1501	Ethiopia	DBS
+SAMN59739642	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1531	Ethiopia	DBS
+SAMN59739643	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1540	Ethiopia	DBS
+SAMN59739644	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1564	Ethiopia	DBS
+SAMN59739645	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1523	Ethiopia	DBS
+SAMN59739646	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1511	Ethiopia	DBS
+SAMN59739647	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1552	Ethiopia	DBS
+SAMN59739648	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1553	Ethiopia	DBS
+SAMN59739649	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1543	Ethiopia	DBS
+SAMN59739650	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1549	Ethiopia	DBS
+SAMN59739651	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1556	Ethiopia	DBS
+SAMN59739652	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1560	Ethiopia	DBS
+SAMN59739653	2024-01-08	Ethiopia:South Region	Homo sapiens	SEBI1580	Ethiopia	DBS
+SAMN59739654	2024-01-08	Ethiopia:Sidama	Homo sapiens	SILR5501	Ethiopia	DBS
+SAMN59739655	2024-01-08	Ethiopia:Sidama	Homo sapiens	SILR5510	Ethiopia	DBS
+SAMN59739656	2024-01-08	Ethiopia:Sidama	Homo sapiens	SILR5512	Ethiopia	DBS
+SAMN59739657	2024-01-08	Ethiopia:Sidama	Homo sapiens	SILR5517	Ethiopia	DBS
+SAMN59739658	2024-01-08	Ethiopia:Sidama	Homo sapiens	SILR5518	Ethiopia	DBS
+SAMN59739659	2024-01-08	Ethiopia:Sidama	Homo sapiens	SILR5513	Ethiopia	DBS
+SAMN59739660	2024-01-08	Ethiopia:Sidama	Homo sapiens	SILR5509	Ethiopia	DBS
+SAMN59739661	2024-01-08	Ethiopia:Sidama	Homo sapiens	SILR5500	Ethiopia	DBS
+SAMN59739662	2024-01-08	Ethiopia:Sidama	Homo sapiens	SILR5504	Ethiopia	DBS
+SAMN59739663	2024-01-08	Ethiopia:Sidama	Homo sapiens	SILR5511	Ethiopia	DBS
+SAMN59739664	2024-01-08	Ethiopia:Sidama	Homo sapiens	SILR5502	Ethiopia	DBS
+SAMN59739665	2024-01-08	Ethiopia:Sidama	Homo sapiens	SILR5503	Ethiopia	DBS
+SAMN59739666	2024-01-08	Ethiopia:Sidama	Homo sapiens	SILR5507	Ethiopia	DBS
+SAMN59739667	2024-01-08	Ethiopia:Sidama	Homo sapiens	SILR5514	Ethiopia	DBS
+SAMN59739668	2024-01-08	Ethiopia:Sidama	Homo sapiens	SILR5520	Ethiopia	DBS
+SAMN59739669	2024-01-08	Ethiopia:Sidama	Homo sapiens	SILR5505	Ethiopia	DBS
+SAMN59739670	2024-01-08	Ethiopia:Sidama	Homo sapiens	SILR5506	Ethiopia	DBS
+SAMN59739671	2024-01-08	Ethiopia:Sidama	Homo sapiens	SILR5508	Ethiopia	DBS
+SAMN59739672	2024-01-08	Ethiopia:Sidama	Homo sapiens	SILR5515	Ethiopia	DBS
+SAMN59739673	2024-01-08	Ethiopia:Sidama	Homo sapiens	SILR5516	Ethiopia	DBS
+SAMN59739674	2024-01-08	Ethiopia:Sidama	Homo sapiens	SILR5519	Ethiopia	DBS
+SAMN59739675	2024-01-08	Ethiopia:Sidama	Homo sapiens	SILR5521	Ethiopia	DBS
+SAMN59739676	2024-01-08	Ethiopia:Tigray	Homo sapiens	TGYE3690	Ethiopia	DBS
+SAMN59739677	2024-01-08	Ethiopia:Tigray	Homo sapiens	TGYE3705	Ethiopia	DBS
+SAMN59739678	2024-01-08	Ethiopia:Tigray	Homo sapiens	TGYE3706	Ethiopia	DBS
+SAMN59739679	2024-01-08	Ethiopia:Tigray	Homo sapiens	TGYE3708	Ethiopia	DBS
+SAMN59739680	2024-01-08	Ethiopia:Tigray	Homo sapiens	TGYE3709	Ethiopia	DBS
+SAMN59739681	2024-01-08	Ethiopia:Tigray	Homo sapiens	TGYE3689	Ethiopia	DBS
+SAMN59739682	2024-01-08	Ethiopia:Tigray	Homo sapiens	TGYE3694	Ethiopia	DBS
+SAMN59739683	2024-01-08	Ethiopia:Tigray	Homo sapiens	TGYE3695	Ethiopia	DBS
+SAMN59739684	2024-01-08	Ethiopia:Tigray	Homo sapiens	TGYE3699	Ethiopia	DBS
+SAMN59739685	2024-01-08	Ethiopia:Tigray	Homo sapiens	TGYE3704	Ethiopia	DBS
+SAMN59739686	2024-01-08	Ethiopia:Tigray	Homo sapiens	TGYE3691	Ethiopia	DBS
+SAMN59739687	2024-01-08	Ethiopia:Tigray	Homo sapiens	TGYE3703	Ethiopia	DBS
+SAMN59739688	2024-01-08	Ethiopia:Tigray	Homo sapiens	TGYE3692	Ethiopia	DBS
+SAMN59739689	2024-01-08	Ethiopia:Tigray	Homo sapiens	TGYE3693	Ethiopia	DBS
+SAMN59739690	2024-01-08	Ethiopia:Tigray	Homo sapiens	TGYE3698	Ethiopia	DBS
+SAMN59739691	2024-01-08	Ethiopia:Tigray	Homo sapiens	TGYE3700	Ethiopia	DBS
+SAMN59739692	2024-01-08	Ethiopia:Tigray	Homo sapiens	TGYE3701	Ethiopia	DBS
+SAMN59739693	2024-01-08	Ethiopia:Tigray	Homo sapiens	TGYE3702	Ethiopia	DBS
+SAMN59739694	2024-01-08	Ethiopia:Tigray	Homo sapiens	TGYE3707	Ethiopia	DBS
+SAMN59739695	2024-01-08	Ethiopia:Tigray	Homo sapiens	TGYE3696	Ethiopia	DBS
+SAMN59739696	2024-01-08	Ethiopia:Tigray	Homo sapiens	TGYE3710	Ethiopia	DBS
+SAMN59739697	2024-01-08	Ethiopia:Tigray	Homo sapiens	TGYE3697	Ethiopia	DBS
+SAMN61087718	2024-01-08	Ethiopia:Afar	Homo sapiens	isolate1	Ethiopia	DBS
+SAMN61087719	2024-01-08	Ethiopia:Afar	Homo sapiens	isolate2	Ethiopia	DBS
+SAMN61087720	2024-01-08	Ethiopia:Afar	Homo sapiens	isolate3	Ethiopia	DBS
+SAMN61087721	2024-01-08	Ethiopia:Afar	Homo sapiens	isolate4	Ethiopia	DBS
+SAMN61087722	2024-01-08	Ethiopia:Afar	Homo sapiens	isolate5	Ethiopia	DBS
+SAMN61087723	2024-01-08	Ethiopia:Afar	Homo sapiens	isolate6	Ethiopia	DBS
+SAMN61087724	2024-01-08	Ethiopia:Afar	Homo sapiens	isolate7	Ethiopia	DBS
+SAMN61087725	2024-01-08	Ethiopia:Afar	Homo sapiens	isolate8	Ethiopia	DBS
+SAMN61087726	2024-01-08	Ethiopia:Afar	Homo sapiens	isolate9	Ethiopia	DBS
+SAMN61087727	2024-01-08	Ethiopia:Afar	Homo sapiens	isolate10	Ethiopia	DBS
+SAMN61087728	2024-01-08	Ethiopia:Afar	Homo sapiens	isolate11	Ethiopia	DBS
+SAMN61087729	2024-01-08	Ethiopia:Afar	Homo sapiens	isolate12	Ethiopia	DBS
+SAMN61087730	2024-01-08	Ethiopia:Afar	Homo sapiens	isolate13	Ethiopia	DBS
+SAMN61087731	2024-01-08	Ethiopia:Afar	Homo sapiens	isolate14	Ethiopia	DBS
+SAMN61087732	2024-01-08	Ethiopia:Afar	Homo sapiens	isolate15	Ethiopia	DBS
+SAMN61087733	2024-01-08	Ethiopia:Afar	Homo sapiens	isolate16	Ethiopia	DBS
+SAMN61087734	2024-01-08	Ethiopia:Afar	Homo sapiens	isolate17	Ethiopia	DBS
+SAMN61087735	2024-01-08	Ethiopia:Amhara	Homo sapiens	isolate18	Ethiopia	DBS
+SAMN61087736	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	isolate19	Ethiopia	DBS
+SAMN61087737	2024-01-08	Ethiopia:Dire Dawa	Homo sapiens	isolate20	Ethiopia	DBS
+SAMN61087738	2024-01-08	Ethiopia:South Region	Homo sapiens	isolate21	Ethiopia	DBS
+SAMN61087739	2024-01-08	Ethiopia:Tigray	Homo sapiens	isolate22	Ethiopia	DBS
+SAMN61087740	2024-01-08	Ethiopia:Tigray	Homo sapiens	isolate23	Ethiopia	DBS
+SAMN61087741	2024-01-08	Ethiopia:Tigray	Homo sapiens	isolate24	Ethiopia	DBS
+SAMN61087742	2024-01-08	Ethiopia:Tigray	Homo sapiens	isolate25	Ethiopia	DBS
+SAMN61087743	2024-01-08	Ethiopia:Tigray	Homo sapiens	isolate26	Ethiopia	DBS
+SAMN61087744	2024-01-08	Ethiopia:Tigray	Homo sapiens	isolate27	Ethiopia	DBS
+SAMN61087745	2024-01-08	Ethiopia:Tigray	Homo sapiens	isolate28	Ethiopia	DBS
+SAMN61087746	2024-01-08	Ethiopia:Tigray	Homo sapiens	isolate29	Ethiopia	DBS
+SAMN61087747	2024-01-08	Ethiopia:Tigray	Homo sapiens	isolate30	Ethiopia	DBS
+SAMN61087748	2024-01-08	Ethiopia:Tigray	Homo sapiens	isolate31	Ethiopia	DBS
+SAMN61087749	2024-01-08	Ethiopia:Tigray	Homo sapiens	isolate32	Ethiopia	DBS
+SAMN61087750	2024-01-08	Ethiopia:Tigray	Homo sapiens	isolate33	Ethiopia	DBS
+SAMN61087751	2024-01-08	Ethiopia:Tigray	Homo sapiens	isolate34	Ethiopia	DBS
+SAMN61087752	2024-01-08	Ethiopia:Tigray	Homo sapiens	isolate35	Ethiopia	DBS
+SAMN61087753	2024-01-08	Ethiopia:Tigray	Homo sapiens	isolate36	Ethiopia	DBS
+SAMN61087754	2024-01-08	Ethiopia:Tigray	Homo sapiens	isolate37	Ethiopia	DBS
+SAMN61087755	2024-01-08	Ethiopia:Tigray	Homo sapiens	isolate38	Ethiopia	DBS
+SAMN61087756	2024-01-08	Ethiopia:Tigray	Homo sapiens	isolate39	Ethiopia	DBS
+SAMN61087757	2024-01-08	Ethiopia:Tigray	Homo sapiens	isolate40	Ethiopia	DBS
+SAMN61087758	2024-01-08	Ethiopia:Tigray	Homo sapiens	isolate41	Ethiopia	DBS
+SAMN61087759	2024-01-08	Ethiopia:Tigray	Homo sapiens	isolate42	Ethiopia	DBS

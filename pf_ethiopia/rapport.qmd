@@ -1,0 +1,169 @@
+---
+title: "Surveillance moléculaire de la résistance aux antipaludiques chez *Plasmodium falciparum* : sites de résurgence, Éthiopie"
+subtitle: "Ré-analyse de PRJNA1465284 (panel d'amplicons PfSMARRTer)"
+author: "Mounguele Keny Karl, GenoLabGab"
+date: today
+lang: fr
+format:
+  html:
+    toc: true
+    embed-resources: true
+    code-fold: true
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r}
+library(readr)
+library(dplyr)
+library(knitr)
+
+manifest <- read_tsv("raw/manifest.tsv", show_col_types = FALSE)
+statut <- read_tsv("qc/statut_echantillons.tsv", show_col_types = FALSE)
+prev <- read_tsv("results/prevalence_par_region.tsv", show_col_types = FALSE)
+coi <- read_tsv("results/coi_final.tsv", show_col_types = FALSE)
+coi_reg <- read_tsv("results/coi_par_region.tsv", show_col_types = FALSE)
+paires <- read_tsv("results/dcifer_paires.tsv", show_col_types = FALSE)
+
+n_runs <- nrow(manifest)
+n_exclus <- sum(statut$statut == "EXCLU")
+n_analyses <- nrow(statut) - n_exclus
+st <- table(coi$statut)
+
+sig <- filter(paires, r >= 0.9, p_adj < 0.05)
+tailles <- count(coi, region)$n
+attendu <- sum(tailles * (tailles - 1)) / (sum(tailles) * (sum(tailles) - 1))
+
+f <- function(m, reg = "Total") filter(prev, marqueur == m, region == reg)
+r622 <- f("K13 R622I")
+p441 <- f("K13 P441L")
+tig <- f("K13 R622I", "Tigray")
+```
+
+## Résumé
+
+Cette ré-analyse porte sur `r n_runs` isolats cliniques de *P. falciparum* collectés dans sept régions d'Éthiopie et génotypés avec le panel multiplex d'amplicons PfSMARRTer (24 amplicons). Après contrôle qualité, `r n_analyses` isolats ont été analysés (`r n_exclus` exclus pour manque de reads).
+
+- Les mutations K13 validées sont rares dans l'ensemble, mais **R622I** est présente chez `r r622$pct` % des isolats (IC 95 % : `r r622$ic_bas`–`r r622$ic_haut`), avec une forte structure géographique (Tigray : `r tig$pct` %). **P441L** (`r p441$pct` %) est limitée à la région Sud.
+- Les marqueurs d'antifolates (DHFR N51I, S108N ; DHPS A437G, K540E) sont proches de la fixation ; DHFR I164L et DHPS A613S sont absents.
+- `r st[["polyclonal"]]` isolats sont classés polyclonaux, `r st[["monoclonal"]]` monoclonaux et `r st[["incertain"]]` incertains.
+- Les paires quasi-clonales (IBD $r \geq 0{,}9$) sont surtout intra-régionales (`r round(100 * mean(sig$meme_region))` % contre `r round(100 * attendu)` % attendu si la répartition était aléatoire). Les mutants K13 ne forment pas une lignée unique.
+
+## 1. Données et méthodes
+
+### 1.1 Données
+
+BioProject PRJNA1465284 (ENA/NCBI) : `r n_runs` runs Illumina 2×149 pb, un par BioSample (326 déposés comme « AMPLICON » et 42 comme « Targeted-Capture » ; les amorces observées en début de reads montrent que les 42 sont aussi du PfSMARRTer). Le panel cible 15 amplicons de résistance (*k13*, *crt*, *mdr1*, *dhfr*, *dhps*) et 9 amplicons de diversité (*ama1*, HeOME A à H). Les séquences d'amorces viennent du protocole PfSMARRTer v1.17 (protocols.io). Les métadonnées disponibles se limitent à la région (`geo_loc_name`) ; la date de collecte est identique pour tous les isolats et n'est pas utilisable, et il n'y a pas d'identifiant patient.
+
+### 1.2 Pipeline
+
+| Étape | Outil | Paramètres principaux |
+|---|---|---|
+| Contrôle qualité | fastp 1.4.0, MultiQC | rapport seul, Q20, longueur minimale 50 pb |
+| Attribution aux amplicons | script Python | 18 pb d'amorce exactes, amorce F en R1 et amorce R en R2 du même amplicon |
+| Retrait des amorces | cutadapt | adaptateurs liés, erreur 10 %, paires sans amorce écartées |
+| Alignement | bwa-mem2, samtools | Pf3D7 (GCF_000002765.6) |
+| Allèles de résistance | pysam (script Python) | comptage par codon et par fragment, Q ≥ 20 sur les 3 bases |
+| Haplotypes | DADA2 | pooling « pseudo », maxEE = 2, sans suppression des chimères |
+| Complexité d'infection | moire 3.7.0 | 4 chaînes, burn-in 20 000, 3 000 itérations, 2 graines |
+| Parenté (IBD) | dcifer 1.5.2 | COI par `getCOI`, fréquences par `calcAfreq` |
+| Statistiques | R | intervalles de Wilson, test de Fisher simulé, correction de Benjamini-Hochberg |
+
+Les versions des autres outils figurent dans `environment.yml`. Les seuils de génotypage et de filtrage sont des choix de l'analyste, pas des valeurs publiées :
+
+- **Statut qualité** : exclu si moins de 1 000 paires attribuées ; à surveiller si le taux d'attribution est inférieur à 50 % ou si un amplicon compte moins de 100 paires.
+- **Génotypage d'un codon** : au moins 20 fragments ; un allèle est retenu s'il a au moins 10 fragments et 5 % des fragments. La prévalence compte les isolats mutants purs ou mixtes parmi les isolats génotypés. Pour DHPS 437, l'allèle sauvage est A (la référence 3D7 porte G).
+- **Haplotypes** : longueur entre 0,8 et 1,3 fois la longueur modale ; au moins 50 reads par locus et par isolat ; un haplotype est retenu s'il a au moins 10 reads et 2 % des reads. Deux positions systématiquement bruitées ont été masquées (AMA1 position 196, HeOME_H position 1).
+- **Statut de polyclonalité** : moyenne des probabilités de moire sur deux graines ; polyclonal si ≥ 0,75, monoclonal si ≤ 0,25, incertain sinon.
+- **Groupes clonaux** : composantes connexes des paires avec $r \geq 0{,}9$ et p ajustée < 0,05.
+
+## 2. Résultats
+
+### 2.1 Contrôle qualité
+
+```{r}
+kable(count(statut, statut, name = "isolats"), col.names = c("Statut", "Isolats"))
+```
+
+![Couverture par amplicon (paires de reads par isolat, échelle log). La ligne pointillée marque le seuil de 100 paires.](results/figures/fig1_couverture_amplicons.png)
+
+### 2.2 Marqueurs de résistance
+
+```{r}
+prev |>
+  filter(region == "Total") |>
+  mutate(`Prévalence % (IC 95 %)` = sprintf("%.1f (%.1f–%.1f)", pct, ic_bas, ic_haut)) |>
+  select(Marqueur = marqueur, `Génotypés` = n, `Mutants ou mixtes` = mutant_ou_mixte,
+         `dont mixtes` = mixte, `Prévalence % (IC 95 %)`) |>
+  kable()
+```
+
+Les prévalences « Total » dépendent de la répartition des isolats par région, qui ne reflète pas la population ; les résultats par région sont plus informatifs.
+
+```{r}
+prev |>
+  filter(marqueur %in% c("K13 R622I", "K13 P441L"), region != "Total") |>
+  mutate(`Prévalence % (IC 95 %)` = sprintf("%.1f (%.1f–%.1f)", pct, ic_bas, ic_haut)) |>
+  arrange(marqueur, desc(pct)) |>
+  select(Marqueur = marqueur, `Région` = region, `Génotypés` = n,
+         `Mutants ou mixtes` = mutant_ou_mixte, `Prévalence % (IC 95 %)`) |>
+  kable()
+```
+
+![Prévalence des marqueurs par région (intervalles de Wilson à 95 %).](results/figures/prevalence_par_region.png)
+
+Hétérogénéité entre régions (test de Fisher exact simulé, 100 000 tirages ; une valeur de 1e-05 est le plancher de la simulation, soit p < 10⁻⁵) :
+
+```{r}
+cat(system2("Rscript", "scripts/test_regions.R", stdout = TRUE, stderr = FALSE), sep = "\n")
+```
+
+### 2.3 Complexité d'infection
+
+![Statut de polyclonalité par région.](results/figures/fig2_polyclonalite_par_region.png)
+
+```{r}
+coi_reg |>
+  mutate(`Polyclonaux % (IC 95 %)` = sprintf("%.1f (%.1f–%.1f)", pct, ic_bas, ic_haut)) |>
+  select(`Région` = region, n, `Polyclonaux (prob. moyenne > 0,5)` = polyclonaux,
+         `Polyclonaux % (IC 95 %)`, `COI moyenne` = coi_moyenne) |>
+  kable()
+```
+
+Les deux graines de moire s'accordent à 82,6 % sur la COI médiane exacte, à 99,4 % à ±1, et à 85,7 % sur la distinction monoclonal / polyclonal. Les désaccords concernent des isolats dont la probabilité de polyclonalité est proche de 0,5 (0,31 à 0,56) : ils sont classés « incertain » plutôt que forcés.
+
+### 2.4 Parenté génétique
+
+![Matrice d'IBD entre isolats, ordonnée par région puis par groupe clonal ; seules les paires significatives sont colorées. Les groupes sont obtenus avec tous les isolats et peuvent être agrandis par chaînage via des isolats polyclonaux.](results/figures/fig3_matrice_parente.png)
+
+```{r}
+cat(system2("Rscript", "scripts/groupes_clonaux.R", stdout = TRUE, stderr = FALSE), sep = "\n")
+```
+
+## 3. Limites
+
+- Le panel ne compte que 9 loci de diversité, dont certains peu diversifiés : la parenté intermédiaire est mal résolue et des lignées proches peuvent ne pas être distinguées. Ce n'est pas un génome entier : les délétions *pfhrp2/3* ne sont pas évaluables.
+- Pas de date de collecte exploitable ni d'identifiant patient : les isolats peuvent ne pas être indépendants (cas récurrents d'un même patient), et aucune tendance temporelle ne peut être estimée.
+- Tous les seuils listés en 1.2 sont des choix d'analyse ; leur effet sur les prévalences n'a pas été testé de façon systématique.
+- Deux artefacts systématiques ont été identifiés et masqués par inspection des données (AMA1 196, A→G ; HeOME_H 1, A→G) ; leur origine n'a pas été établie.
+- Le statut de polyclonalité reste incertain pour environ un cinquième des isolats ; les groupes clonaux du jeu « tous isolats » peuvent être gonflés par chaînage.
+- « Isolé » (sans proche parent dans le jeu) ne signifie pas d'origine indépendante : un parent proche peut ne pas avoir été échantillonné.
+
+## 4. Reproductibilité
+
+Les scripts (`scripts/`), les listes d'amorces (`ref/`) et ce document permettent de régénérer les tableaux et les figures à partir des FASTQ publics. L'emballage en workflow Snakemake est prévu.
+
+## Références {.unnumbered}
+
+- Sadler JM et al. (2024). Application of a new highly multiplexed amplicon sequencing tool to evaluate *Plasmodium falciparum* antimalarial resistance and relatedness in individual and pooled samples from Dschang, Cameroon. *Front Parasitol* 3:1509261. doi:10.3389/fpara.2024.1509261
+- Juliano J, Sadler J. PfSMARRTer protocol v1.17. protocols.io. doi:10.17504/protocols.io.e6nvwbwy7vmk/v3
+- Martin M (2011). Cutadapt removes adapter sequences from high-throughput sequencing reads. *EMBnet.journal* 17:10–12.
+- Vasimuddin M et al. (2019). Efficient architecture-aware acceleration of BWA-MEM for multicore systems. *IEEE IPDPS*.
+- Danecek P et al. (2021). Twelve years of SAMtools and BCFtools. *GigaScience* 10:giab008.
+- Callahan BJ et al. (2016). DADA2: high-resolution sample inference from Illumina amplicon data. *Nat Methods* 13:581–583.
+- Gerlovina I et al. (2022). Dcifer: an IBD-based method to calculate genetic distance between polyclonal infections. *Genetics* 222:iyac126.
+- Murphy M et al. moire (référence à compléter : article et dépôt EPPIcenter/moire).
+- Wilson EB (1927). Probable inference, the law of succession, and statistical inference. *J Am Stat Assoc* 22:209–212.
+- Benjamini Y, Hochberg Y (1995). Controlling the false discovery rate. *J R Stat Soc B* 57:289–300.

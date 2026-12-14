@@ -1,0 +1,18 @@
+# Données brutes et intermédiaires volumineuses (retéléchargeables / regénérables)
+raw/fastq/
+raw/*.fastq*
+trimmed/
+aln/
+test_cutadapt/
+ref/Pf3D7.fna*
+ref/Pf3D7.gff.gz
+qc/fastp/
+qc/multiqc/
+results/dada2/*/filtered/
+results/*.rds
+logs/trim_SRR*.txt
+*.bam
+*.bam.bai
+__pycache__/
+.Rhistory
+.Rproj.user/

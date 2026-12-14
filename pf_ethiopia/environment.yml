@@ -1,0 +1,22 @@
+name: pf_ethiopia
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.13
+  - fastp=1.4.0
+  - multiqc
+  - cutadapt
+  - bwa-mem2
+  - samtools
+  - pysam
+  - sra-tools
+  - pandas
+  - matplotlib
+  - r-base
+  - r-tidyverse
+  - r-remotes
+  - r-igraph
+  - bioconductor-dada2
+  - quarto
+# moire et dcifer ne sont pas sur Bioconda, voir README.md pour l'installation.

@@ -1,0 +1,369 @@
+run_accession	sample_accession	library_strategy	library_selection	experiment_title	sample_title	sample_alias	country	location	collection_date
+SRR38527159	SAMN59739378	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527173	SAMN59739419	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527174	SAMN59739418	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527177	SAMN59739415	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527178	SAMN59739414	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527182	SAMN59739411	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527186	SAMN59739457	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527187	SAMN59739456	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527205	SAMN59739440	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527211	SAMN59739434	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527224	SAMN59739564	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527236	SAMN59739553	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527240	SAMN59739550	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527245	SAMN59739468	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527246	SAMN59739467	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527253	SAMN59739461	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527254	SAMN59739460	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527257	SAMN59739406	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527258	SAMN59739405	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527262	SAMN59739694	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527264	SAMN59739692	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527267	SAMN59739690	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527268	SAMN59739689	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527269	SAMN59739688	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527275	SAMN59739682	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527282	SAMN59739676	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527286	SAMN59739648	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527291	SAMN59739643	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527294	SAMN59739641	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527304	SAMN59739398	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527305	SAMN59739631	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527306	SAMN59739630	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527311	SAMN59739625	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527313	SAMN59739598	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527321	SAMN59739591	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527331	SAMN59739393	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527334	SAMN59739579	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527336	SAMN59739577	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527337	SAMN59739576	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527343	SAMN59739521	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527352	SAMN59739512	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527363	SAMN59739502	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527364	SAMN59739385	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527371	SAMN59739402	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527372	SAMN59739375	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527373	SAMN59739671	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527375	SAMN59739669	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527376	SAMN59739668	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527377	SAMN59739667	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527380	SAMN59739664	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527381	SAMN59739663	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527383	SAMN59739401	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527386	SAMN59739659	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527389	SAMN59739656	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527392	SAMN59739653	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527403	SAMN59739618	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527404	SAMN59739617	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527405	SAMN59739616	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527408	SAMN59739613	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527409	SAMN59739612	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527416	SAMN59739606	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527420	SAMN59739602	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527427	SAMN59739546	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527435	SAMN59739539	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527442	SAMN59739532	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527449	SAMN59739526	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527450	SAMN59739525	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527452	SAMN59739523	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527455	SAMN59739495	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527459	SAMN59739384	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527460	SAMN59739491	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527470	SAMN59739383	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527472	SAMN59739480	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527476	SAMN59739476	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527483	SAMN59739372	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR39304231	SAMN61087726	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304236	SAMN61087758	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304243	SAMN61087752	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304244	SAMN61087751	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304249	SAMN61087747	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304254	SAMN61087742	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304256	SAMN61087740	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304257	SAMN61087739	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304259	SAMN61087720	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304260	SAMN61087737	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304261	SAMN61087736	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR38527172	SAMN59739420	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527175	SAMN59739417	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527180	SAMN59739412	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527181	SAMN59739376	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527183	SAMN59739410	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527191	SAMN59739452	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527192	SAMN59739380	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527193	SAMN59739451	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527197	SAMN59739447	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527203	SAMN59739379	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527207	SAMN59739438	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527213	SAMN59739432	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527216	SAMN59739374	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527220	SAMN59739568	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527221	SAMN59739567	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527225	SAMN59739563	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527232	SAMN59739557	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527237	SAMN59739552	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527249	SAMN59739464	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527263	SAMN59739693	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527272	SAMN59739685	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527276	SAMN59739403	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527279	SAMN59739679	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527293	SAMN59739399	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527297	SAMN59739638	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527300	SAMN59739635	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527302	SAMN59739633	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527312	SAMN59739624	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527318	SAMN59739593	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527319	SAMN59739592	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527323	SAMN59739589	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527324	SAMN59739588	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527328	SAMN59739584	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527332	SAMN59739581	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527335	SAMN59739578	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527338	SAMN59739575	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527339	SAMN59739574	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527344	SAMN59739520	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527346	SAMN59739518	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527347	SAMN59739517	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527351	SAMN59739513	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527356	SAMN59739509	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527358	SAMN59739507	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527362	SAMN59739503	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527365	SAMN59739501	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527382	SAMN59739662	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527391	SAMN59739654	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527395	SAMN59739651	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527398	SAMN59739622	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527407	SAMN59739614	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527412	SAMN59739610	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527415	SAMN59739607	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527423	SAMN59739600	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527443	SAMN59739388	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527444	SAMN59739531	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527445	SAMN59739530	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527447	SAMN59739528	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527463	SAMN59739488	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527465	SAMN59739486	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527471	SAMN59739481	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527474	SAMN59739478	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527479	SAMN59739473	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR39304234	SAMN61087723	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304239	SAMN61087756	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304240	SAMN61087755	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304246	SAMN61087749	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304247	SAMN61087748	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304250	SAMN61087746	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304262	SAMN61087735	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304265	SAMN61087732	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304266	SAMN61087731	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304267	SAMN61087730	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304269	SAMN61087728	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304270	SAMN61087719	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR38527164	SAMN59739427	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527166	SAMN59739425	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527167	SAMN59739424	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527170	SAMN59739377	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527179	SAMN59739413	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527196	SAMN59739448	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527198	SAMN59739446	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527206	SAMN59739439	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527208	SAMN59739437	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527209	SAMN59739436	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527210	SAMN59739435	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527217	SAMN59739571	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527219	SAMN59739569	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527223	SAMN59739565	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527226	SAMN59739562	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527235	SAMN59739554	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527238	SAMN59739390	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527242	SAMN59739549	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527243	SAMN59739470	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527248	SAMN59739465	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527255	SAMN59739459	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527260	SAMN59739696	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527274	SAMN59739683	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527277	SAMN59739681	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527284	SAMN59739674	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527285	SAMN59739649	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527288	SAMN59739646	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527298	SAMN59739637	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527299	SAMN59739636	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527317	SAMN59739594	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527322	SAMN59739590	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527329	SAMN59739583	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527340	SAMN59739573	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527341	SAMN59739522	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527345	SAMN59739519	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527348	SAMN59739516	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527354	SAMN59739511	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527368	SAMN59739498	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527369	SAMN59739673	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527370	SAMN59739672	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527378	SAMN59739666	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527379	SAMN59739665	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527387	SAMN59739658	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527388	SAMN59739657	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527394	SAMN59739400	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527397	SAMN59739623	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527399	SAMN59739397	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527406	SAMN59739615	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527417	SAMN59739605	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527422	SAMN59739601	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527424	SAMN59739599	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527426	SAMN59739547	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527430	SAMN59739543	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527431	SAMN59739542	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527432	SAMN59739389	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527438	SAMN59739536	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527441	SAMN59739533	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527448	SAMN59739527	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527473	SAMN59739479	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527475	SAMN59739477	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527477	SAMN59739475	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR39304233	SAMN61087724	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304235	SAMN61087759	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304238	SAMN61087757	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304258	SAMN61087738	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304263	SAMN61087734	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304268	SAMN61087729	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304271	SAMN61087718	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR38527158	SAMN59739407	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527160	SAMN59739431	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527161	SAMN59739430	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527168	SAMN59739423	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527176	SAMN59739416	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527185	SAMN59739408	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527188	SAMN59739455	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527190	SAMN59739453	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527194	SAMN59739450	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527195	SAMN59739449	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527199	SAMN59739445	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527200	SAMN59739444	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527201	SAMN59739443	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527202	SAMN59739442	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527214	SAMN59739572	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527231	SAMN59739558	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527233	SAMN59739556	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527234	SAMN59739555	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527239	SAMN59739551	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527241	SAMN59739471	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527247	SAMN59739466	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527250	SAMN59739463	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527251	SAMN59739462	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527252	SAMN59739381	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527256	SAMN59739458	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527259	SAMN59739697	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527261	SAMN59739695	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527265	SAMN59739404	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527271	SAMN59739686	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527278	SAMN59739680	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527283	SAMN59739675	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527289	SAMN59739645	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527295	SAMN59739640	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527301	SAMN59739634	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527303	SAMN59739632	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527309	SAMN59739627	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527310	SAMN59739626	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527315	SAMN59739596	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527316	SAMN59739595	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527320	SAMN59739394	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527325	SAMN59739587	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527326	SAMN59739586	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527349	SAMN59739515	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527359	SAMN59739506	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527360	SAMN59739505	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527366	SAMN59739500	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527367	SAMN59739499	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527384	SAMN59739661	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527385	SAMN59739660	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527401	SAMN59739620	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527410	SAMN59739396	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527414	SAMN59739608	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527418	SAMN59739604	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527419	SAMN59739603	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527425	SAMN59739548	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527429	SAMN59739544	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527437	SAMN59739537	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527440	SAMN59739534	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527451	SAMN59739524	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527453	SAMN59739497	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527456	SAMN59739494	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527457	SAMN59739493	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527461	SAMN59739490	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527467	SAMN59739484	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527468	SAMN59739483	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527480	SAMN59739472	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR39304232	SAMN61087725	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304237	SAMN61087722	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304245	SAMN61087750	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304251	SAMN61087745	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304252	SAMN61087744	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304253	SAMN61087743	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304264	SAMN61087733	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR38527162	SAMN59739429	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527163	SAMN59739428	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527165	SAMN59739426	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527169	SAMN59739422	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527171	SAMN59739421	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527184	SAMN59739409	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527189	SAMN59739454	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527204	SAMN59739441	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527212	SAMN59739433	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527215	SAMN59739392	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527218	SAMN59739570	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527222	SAMN59739566	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527227	SAMN59739391	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527228	SAMN59739561	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527229	SAMN59739560	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527230	SAMN59739559	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527244	SAMN59739469	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527266	SAMN59739691	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527270	SAMN59739687	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527273	SAMN59739684	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527280	SAMN59739678	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527281	SAMN59739677	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527287	SAMN59739647	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527290	SAMN59739644	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527292	SAMN59739642	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527296	SAMN59739639	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527307	SAMN59739629	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527308	SAMN59739628	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527314	SAMN59739597	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527327	SAMN59739585	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527330	SAMN59739582	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527333	SAMN59739580	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527342	SAMN59739387	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527350	SAMN59739514	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527353	SAMN59739386	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527355	SAMN59739510	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527357	SAMN59739508	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527361	SAMN59739504	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527374	SAMN59739670	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527390	SAMN59739655	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527393	SAMN59739652	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527396	SAMN59739650	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527400	SAMN59739621	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527402	SAMN59739619	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527411	SAMN59739611	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527413	SAMN59739609	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527421	SAMN59739395	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527428	SAMN59739545	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527433	SAMN59739541	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527434	SAMN59739540	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527436	SAMN59739538	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527439	SAMN59739535	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527446	SAMN59739529	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527454	SAMN59739496	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527458	SAMN59739492	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527462	SAMN59739489	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527464	SAMN59739487	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527466	SAMN59739485	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527469	SAMN59739482	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527478	SAMN59739474	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527481	SAMN59739382	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR38527482	SAMN59739373	AMPLICON	PCR	NextSeq 550 sequencing: PfSMARRT Multiplex Amplicon Targeted Sequencing					
+SRR39304230	SAMN61087727	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304241	SAMN61087754	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304242	SAMN61087753	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304248	SAMN61087721	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
+SRR39304255	SAMN61087741	Targeted-Capture	PCR	NextSeq 550 sequencing: Molecular surveillance of antimalarial drug resistance markers in Plasmodium falciparum from clinical resurgence sites in Ethiopia					
