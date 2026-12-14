@@ -1,0 +1,12 @@
+name: tbprofiler_env
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.13
+  - tb-profiler
+  - samtools
+  - minimap2
+  - pandas
+  - matplotlib
+  - pigz

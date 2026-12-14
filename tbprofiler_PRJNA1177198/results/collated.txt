@@ -1,0 +1,180 @@
+sample	main_lineage	sub_lineage	spoligotype	drtype	target_median_depth	pct_reads_mapped	num_reads_mapped	num_dr_variants	num_other_variants	rifampicin	rifapentine	isoniazid	ethambutol	pyrazinamide	moxifloxacin	levofloxacin	bedaquiline	delamanid	pretomanid	linezolid	streptomycin	amikacin	kanamycin	capreomycin	clofazimine	ethionamide	prothionamide	para-aminosalicylic_acid	cycloserine
+SRR31099169	lineage1	lineage1.1.3	-	Susceptible	9.0	75.95	171231	0	18	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099322			-	MDR-TB	6.0	73.12	116055	2	15	rpoB p.Ser450Leu (0.60)	rpoB p.Ser450Leu (0.60)	inhA c.-777C>T (0.36)	-	-	-	-	-	-	-	-	-	-	-	-	-	inhA c.-777C>T (0.36)	inhA c.-777C>T (0.36)	-	-
+SRR31099268			-	Susceptible	0.0	82.28	172389	0	3	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099362			-	MDR-TB	0.0	61.1	100408	3	5	rpoB p.Leu430Pro (0.91)	rpoB p.Leu430Pro (0.91)	katG p.Ser315Thr (0.95)	-	-	-	-	-	-	-	-	gid c.102delG (0.38)	-	-	-	-	-	-	-	-
+SRR31099271			-	Susceptible	0.0	71.18	89099	0	7	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31789295			-	Susceptible	0.0	85.7	32823	0	0	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099168	lineage2	lineage2.2.1.2	-	HR-TB	10.0	90.94	128268	4	14	-	-	katG p.Asn138Asp (0.98)	-	-	gyrA p.Ala90Val (0.93)	gyrA p.Ala90Val (0.93)	-	-	-	-	rpsL p.Lys43Arg (0.94)	rrs n.1401A>G (0.94)	rrs n.1401A>G (0.94)	rrs n.1401A>G (0.94)	-	-	-	-	-
+SRR31099369			-	Pre-XDR-TB	0.0	92.36	10414	7	5	rpoB p.Asp435Tyr (0.93)	rpoB p.Asp435Tyr (0.93)	inhA c.-777C>T (0.96), katG p.Ser315Thr (0.96)	embB p.Gln497Arg (0.96)	pncA p.Thr160Ala (0.98)	gyrA p.Asp94Gly (0.99)	gyrA p.Asp94Gly (0.99)	-	-	-	-	rpsL p.Lys43Arg (0.97)	-	-	-	-	inhA c.-777C>T (0.96)	inhA c.-777C>T (0.96)	-	-
+SRR31099297			-	Pre-XDR-TB	1.0	88.51	22595	5	5	rpoB p.Ser450Leu (0.95)	rpoB p.Ser450Leu (0.95)	katG p.Ser315Thr (1.00)	embB p.Met306Val (0.96)	-	gyrA p.Asp94Ala (0.96)	gyrA p.Asp94Ala (0.96)	-	-	-	-	rpsL p.Lys43Arg (0.90)	-	-	-	-	-	-	-	-
+SRR31099255			-	Pre-XDR-TB	0.0	76.92	34452	7	12	rpoB p.Ser441Leu (0.80)	rpoB p.Ser441Leu (0.80)	katG p.Ser315Thr (0.93)	embB p.Met306Val (0.97)	pncA p.Ala46Val (0.94)	gyrA p.Ala90Val (0.90), gyrA p.Asp94Ala (0.99)	gyrA p.Ala90Val (0.90), gyrA p.Asp94Ala (0.99)	-	-	-	-	-	-	eis c.-12C>T (0.96)	-	-	-	-	-	-
+SRR31099334			-	Pre-XDR-TB	0.0	79.69	71961	8	6	rpoB p.Asp435Tyr (0.89)	rpoB p.Asp435Tyr (0.89)	inhA c.-777C>T (0.97), katG p.Ser315Thr (0.95)	embB p.Gln497Arg (0.97)	pncA p.Thr160Ala (0.96)	gyrA p.Asp94Gly (0.98)	gyrA p.Asp94Gly (0.98)	-	-	-	-	rpsL p.Lys43Arg (0.88)	-	-	-	-	ethA c.-11A>G (0.98), inhA c.-777C>T (0.97)	inhA c.-777C>T (0.97)	-	-
+SRR31099282			-	Pre-XDR-TB	0.0	87.61	136772	9	8	rpoB p.Asp435Tyr (0.94)	rpoB p.Asp435Tyr (0.94)	katG p.Ser315Thr (0.94)	embB p.Gly406Ala (0.88), embB p.Met306Ile (0.87)	pncA p.Gln10Lys (0.98)	gyrA p.Asp94Tyr (0.96)	gyrA p.Asp94Tyr (0.96)	-	-	-	-	gid p.Glu92* (0.90)	rrs n.1401A>G (0.97)	rrs n.1401A>G (0.97)	rrs n.1401A>G (0.97)	-	ethA p.Tyr50* (0.96)	ethA p.Tyr50* (0.96)	-	-
+SRR31099333			-	Pre-XDR-TB	0.0	85.49	101302	7	7	rpoB p.Ser450Leu (0.97)	rpoB p.Ser450Leu (0.97)	katG p.Ser315Thr (0.97)	-	pncA p.Ala3Glu (0.91)	gyrA p.Ala90Val (0.91)	gyrA p.Ala90Val (0.91)	-	-	-	-	rpsL p.Lys88Arg (0.70)	rrs n.1401A>G (0.99)	rrs n.1401A>G (0.99)	rrs n.1401A>G (0.99)	-	ethA p.Tyr84Asp (0.95)	-	-	-
+SRR31099158	lineage4	lineage4.8	-	RR-TB	15.0	89.07	212350	1	10	rpoB p.Ser450Leu (0.97)	rpoB p.Ser450Leu (0.97)	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099243			-	Pre-XDR-TB	0.0	93.87	11264	7	5	rpoB p.Ser450Leu (0.96)	rpoB p.Ser450Leu (0.96)	inhA c.-777C>T (0.98), katG p.Ser315Thr (0.99)	embB p.Gln497Arg (0.98)	pncA p.Gly132Ala (0.95)	gyrA p.Asp94Gly (0.99)	gyrA p.Asp94Gly (0.99)	-	-	-	-	rpsL p.Lys43Arg (0.93)	-	-	-	-	inhA c.-777C>T (0.98)	inhA c.-777C>T (0.98)	-	-
+SRR31099304			-	MDR-TB	0.0	91.53	124361	5	9	rpoB p.Ser450Trp (0.94)	rpoB p.Ser450Trp (0.94)	katG p.Ser315Thr (0.98)	embB p.Met306Ile (0.86)	pncA p.Val155Gly (0.97)	-	-	-	-	-	-	-	rrs n.1401A>G (0.99)	rrs n.1401A>G (0.99)	rrs n.1401A>G (0.99)	-	-	-	-	-
+SRR31099367	lineage2	lineage2.2.1	-	HR-TB	17.0	89.17	174827	2	28	-	-	katG p.Ser315Thr (0.89)	-	-	-	-	-	-	-	-	rpsL p.Lys43Arg (0.91)	-	-	-	-	-	-	-	-
+SRR31099351			-	Pre-XDR-TB	0.0	69.04	61892	5	7	rpoB p.Ser450Leu (0.96)	rpoB p.Ser450Leu (0.96)	-	embB p.Tyr319Cys (0.97)	pncA p.Thr76Pro (0.25)	gyrA p.Ala90Val (0.32), gyrB p.Glu501Asp (0.48)	gyrA p.Ala90Val (0.32), gyrB p.Glu501Asp (0.48)	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099308			-	Pre-XDR-TB	1.0	91.2	29761	7	6	rpoB p.Ser450Leu (0.95)	rpoB p.Ser450Leu (0.95)	inhA c.-770T>C (0.96), katG p.Ser315Thr (0.97)	embB p.Met306Val (0.94)	pncA p.His43Pro (0.97)	gyrA p.Asp94Gly (1.00)	gyrA p.Asp94Gly (1.00)	-	-	-	-	rpsL p.Lys43Arg (0.89)	-	-	-	-	inhA c.-770T>C (0.96)	inhA c.-770T>C (0.96)	-	-
+SRR31099259			-	Susceptible	0.0	83.88	97876	0	4	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099171	lineage4	lineage4.9	-	Other	32.0	92.0	309271	1	1	-	-	-	-	-	-	-	-	-	-	rplC p.Cys154Arg (0.96)	-	-	-	-	-	-	-	-	-
+SRR31099294			-	Pre-XDR-TB	2.0	86.41	36797	7	6	rpoB p.Ser450Leu (0.94)	rpoB p.Ser450Leu (0.94)	katG p.Ser315Thr (0.93)	embB p.Met306Val (0.97)	pncA p.Asp136Gly (0.97)	gyrA p.Asp94Asn (0.98)	gyrA p.Asp94Asn (0.98)	-	-	-	-	rpsL p.Lys43Arg (0.92)	-	-	-	-	ethA p.Met1? (1.00)	ethA p.Met1? (1.00)	-	-
+SRR31099344			-	Susceptible	0.0	67.95	31384	0	7	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099293			-	Pre-XDR-TB	0.0	92.34	157972	7	5	rpoB p.Ser450Leu (0.98)	rpoB p.Ser450Leu (0.98)	inhA c.-777C>T (0.98), katG p.Ser315Thr (0.95)	embB p.Gln497Arg (0.96)	pncA p.Gly132Ala (0.93)	gyrA p.Asp94Gly (0.98)	gyrA p.Asp94Gly (0.98)	-	-	-	-	rpsL p.Lys43Arg (0.94)	-	-	-	-	inhA c.-777C>T (0.98)	inhA c.-777C>T (0.98)	-	-
+SRR31099349			-	Susceptible	0.0	60.33	58801	0	7	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31789304			-	Susceptible	0.0	89.53	52425	0	0	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099252			-	Other	0.0	83.39	19219	3	6	-	-	-	-	-	gyrA p.Ala90Val (0.95)	gyrA p.Ala90Val (0.95)	-	-	-	-	rpsL p.Lys43Arg (0.92)	rrs n.1401A>G (1.00)	rrs n.1401A>G (1.00)	rrs n.1401A>G (1.00)	-	-	-	-	-
+SRR31789306			-	Susceptible	0.0	90.38	21254	0	0	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099234			-	Pre-XDR-TB	0.0	47.78	5528	2	10	rpoB p.Leu452Pro (0.89)	rpoB p.Leu452Pro (0.89)	-	-	-	gyrA p.Asp94Gly (0.99)	gyrA p.Asp94Gly (0.99)	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099241			-	Pre-XDR-TB	0.0	85.42	15391	6	11	rpoB p.Leu430Pro (0.98)	rpoB p.Leu430Pro (0.98)	inhA c.-777C>T (0.89)	embB p.Met306Ile (0.96)	-	gyrA p.Ala90Val (0.91)	gyrA p.Ala90Val (0.91)	-	-	-	-	rrs n.514A>C (0.91)	rrs n.1401A>G (0.97)	rrs n.1401A>G (0.97)	rrs n.1401A>G (0.97)	-	inhA c.-777C>T (0.89)	inhA c.-777C>T (0.89)	-	-
+SRR31099174			-	HR-TB	4.0	78.96	94931	1	13	-	-	katG p.Ser315Thr (0.98)	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31789294			-	Susceptible	0.0	83.26	35435	0	0	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099307			-	Pre-XDR-TB	1.0	85.11	40478	5	7	rpoB p.Ser450Leu (0.95)	rpoB p.Ser450Leu (0.95)	katG p.Ser315Thr (0.96)	embB p.Asp354Ala (0.99)	-	gyrB p.Asn499Asp (0.94)	gyrB p.Asn499Asp (0.94)	-	-	-	-	rpsL p.Lys43Arg (0.90)	-	-	-	-	-	-	-	-
+SRR31099178			-	Susceptible	0.0	25.95	4261	0	4	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31789299			-	Susceptible	0.0	94.28	90806	0	0	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099220			-	Pre-XDR-TB	0.0	92.11	169747	7	4	rpoB p.Ser450Leu (0.94)	rpoB p.Ser450Leu (0.94)	katG p.Ser315Thr (0.96)	embB p.Met306Val (0.95)	pncA p.Leu120Arg (0.97)	gyrA p.Asp94Tyr (0.97)	gyrA p.Asp94Tyr (0.97)	-	-	-	-	rpsL p.Lys43Arg (0.93)	rrs n.1401A>G (0.95)	rrs n.1401A>G (0.95)	rrs n.1401A>G (0.95)	-	-	-	-	-
+SRR31099328			-	Susceptible	0.0	70.67	46601	0	7	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099122	lineage1	lineage1.1.2	-	Susceptible	63.0	91.21	524165	0	73	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099253			-	Pre-XDR-TB	0.0	80.37	11916	6	9	rpoB p.Ser450Leu (0.78)	rpoB p.Ser450Leu (0.78)	katG p.Ser315Thr (0.90)	embB p.Glu405Asp (0.89)	pncA p.Leu172Pro (0.98)	gyrA p.Ala90Val (0.95)	gyrA p.Ala90Val (0.95)	-	-	-	-	-	rrs n.1401A>G (1.00)	rrs n.1401A>G (1.00)	rrs n.1401A>G (1.00)	-	-	-	-	-
+SRR31789305			-	Susceptible	0.0	81.75	42141	0	0	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099117	lineage1	lineage1.1.2	-	Susceptible	47.0	91.95	438392	0	71	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099365	lineage1	lineage1.1.2	-	Susceptible	41.0	87.69	375773	0	73	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31789303			-	Susceptible	0.0	85.29	20738	0	0	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31789292			-	Susceptible	0.0	85.36	22231	0	0	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099264			-	Susceptible	0.0	83.76	154793	0	6	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099329			-	Susceptible	0.0	73.08	83868	0	11	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31789302			-	Susceptible	0.0	83.92	24732	0	0	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099314			-	Pre-XDR-TB	0.0	73.67	2015	5	5	rpoB p.Ser450Leu (0.97)	rpoB p.Ser450Leu (0.97)	-	embB p.Met306Val (0.94)	pncA p.Thr177Pro (0.98)	gyrB p.Thr500Asn (0.91)	gyrB p.Thr500Asn (0.91)	-	-	-	-	rpsL p.Lys43Arg (0.97)	-	-	-	-	-	-	-	-
+SRR31099311			-	Pre-XDR-TB	0.0	76.72	24420	5	5	rpoB p.Ser450Leu (0.95)	rpoB p.Ser450Leu (0.95)	katG p.Ser315Thr (0.96)	embB p.Met306Leu (0.94)	pncA p.Asp136Tyr (0.99)	gyrA p.Asp94Gly (1.00)	gyrA p.Asp94Gly (1.00)	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099238			-	Susceptible	0.0	34.59	5023	0	4	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099267			-	Susceptible	0.0	72.15	90252	0	7	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099130			-	MDR-TB	0.0	68.62	21566	6	5	rpoB p.Ser450Leu (0.96)	rpoB p.Ser450Leu (0.96)	inhA c.-777C>T (0.98), katG p.Ser315Thr (0.98)	embB p.Gln497Arg (0.94)	pncA p.Gly132Ala (0.94)	-	-	-	-	-	-	rpsL p.Lys43Arg (0.93)	-	-	-	-	inhA c.-777C>T (0.98)	inhA c.-777C>T (0.98)	-	-
+SRR31099340			-	RR-TB	0.0	16.5	2976	1	4	rpoB p.Ser450Leu (0.81)	rpoB p.Ser450Leu (0.81)	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099296	lineage2	lineage2.2.1.1	-	Pre-XDR-TB	7.0	88.28	48561	5	11	rpoB p.Ser450Leu (0.94)	rpoB p.Ser450Leu (0.94)	katG p.Ser315Thr (0.95)	embB p.Met306Val (0.93)	-	gyrA p.Asp94Asn (0.98)	gyrA p.Asp94Asn (0.98)	-	-	-	-	rpsL p.Lys43Arg (0.91)	-	-	-	-	-	-	-	-
+SRR31099302			-	Pre-XDR-TB	1.0	81.89	25119	5	3	rpoB p.Ser450Leu (0.96)	rpoB p.Ser450Leu (0.96)	katG p.Ser315Thr (0.94)	embB p.Met306Ile (0.83)	-	gyrA p.Asp94Asn (0.96)	gyrA p.Asp94Asn (0.96)	-	-	-	-	rpsL p.Lys88Arg (0.85)	-	-	-	-	-	-	-	-
+SRR31099330			-	Susceptible	0.0	70.34	99710	0	8	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099350			-	Susceptible	0.0	68.07	122444	0	7	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099270			-	Susceptible	0.0	85.24	114847	0	4	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099177			-	MDR-TB	4.0	80.47	106630	5	9	rpoB p.Ser450Leu (0.96)	rpoB p.Ser450Leu (0.96)	inhA c.-777C>T (0.98), katG p.Ser315Thr (0.97)	embB p.Met306Ile (0.88)	-	-	-	-	-	-	-	-	-	eis c.-10G>A (0.96)	-	-	inhA c.-777C>T (0.98)	inhA c.-777C>T (0.98)	-	-
+SRR31789297			-	Susceptible	0.0	92.06	56152	0	0	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099303			-	RR-TB	0.0	71.78	3282	1	0	rpoB p.Ser450Leu (0.97)	rpoB p.Ser450Leu (0.97)	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099190			-	MDR-TB	0.0	54.33	7734	5	4	rpoB p.Ser450Leu (0.97)	rpoB p.Ser450Leu (0.97)	katG p.Ser315Thr (0.90)	embB p.Met306Val (0.89)	pncA c.485delG (0.45)	-	-	-	-	-	-	rpsL p.Lys43Arg (0.90)	-	-	-	-	-	-	-	-
+SRR31099260			-	Susceptible	0.0	70.27	67738	0	6	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099320			-	Pre-XDR-TB	4.0	83.03	197793	5	9	rpoB p.Ser450Leu (0.96)	rpoB p.Ser450Leu (0.96)	katG p.Ser315Thr (0.96)	embB p.Met306Val (0.93)	-	gyrA p.Asp94Gly (0.98)	gyrA p.Asp94Gly (0.98)	-	-	-	-	rpsL p.Lys43Arg (0.94)	-	-	-	-	-	-	-	-
+SRR31789307			-	Susceptible	0.0	85.24	43844	0	0	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099115	lineage1	lineage1.1.2	-	Susceptible	41.0	90.23	362450	0	68	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099131			-	HR-TB	0.0	35.0	18363	3	6	-	-	inhA c.-777C>T (0.98)	-	pncA p.Pro54Thr (0.42)	gyrA p.Asp94Gly (0.42)	gyrA p.Asp94Gly (0.42)	-	-	-	-	-	-	-	-	-	inhA c.-777C>T (0.98)	inhA c.-777C>T (0.98)	-	-
+SRR31099162			-	Pre-XDR-TB	2.0	86.41	123764	5	4	rpoB p.Ser450Leu (0.94)	rpoB p.Ser450Leu (0.94)	inhA c.-777C>T (0.97), katG p.Ser315Thr (0.97)	embB p.Gln497Lys (0.93)	-	gyrA p.Asp94Gly (0.99)	gyrA p.Asp94Gly (0.99)	-	-	-	-	-	-	-	-	-	inhA c.-777C>T (0.97)	inhA c.-777C>T (0.97)	-	-
+SRR31099372			-	Pre-XDR-TB	0.0	92.11	7369	5	4	rpoB p.Leu452Pro (0.94)	rpoB p.Leu452Pro (0.94)	-	-	pncA p.Ile133Thr (0.98)	gyrA p.Asp94Tyr (0.96)	gyrA p.Asp94Tyr (0.96)	-	-	-	-	rpsL p.Lys43Arg (0.95)	-	-	-	-	ethA c.1290delC (0.80)	ethA c.1290delC (0.80)	-	-
+SRR31099161	lineage2	lineage2.2.1	-	XDR-TB	4.0	88.84	237590	9	7	rpoB p.Ser450Leu (0.96)	rpoB p.Ser450Leu (0.96)	katG p.Ser315Thr (0.91)	embB p.Gly406Ala (0.86)	pncA c.-11A>G (0.98)	gyrA p.Ala90Val (0.92)	gyrA p.Ala90Val (0.92)	-	-	-	rplC p.Cys154Arg (0.99)	rpsL p.Lys43Arg (0.92)	-	eis c.-12C>T (0.90)	-	-	ethA c.110delA (0.35)	ethA c.110delA (0.35)	-	-
+SRR31099345			-	Other	0.0	68.35	30570	1	5	-	-	-	-	-	gyrA p.Ser91Pro (0.96)	gyrA p.Ser91Pro (0.96)	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099126	lineage3	lineage3	-	Susceptible	68.0	90.75	626420	0	33	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099361			-	MDR-TB	0.0	56.63	24957	2	43	rpoB p.Ser450Leu (0.97)	rpoB p.Ser450Leu (0.97)	katG p.Ser315Thr (0.93)	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099319			-	Pre-XDR-TB	3.0	82.33	92910	6	4	rpoB p.Ser450Leu (0.84)	rpoB p.Ser450Leu (0.84)	katG p.Ser315Thr (0.85)	embB p.Gln497Arg (0.89)	pncA p.Trp68Leu (0.84)	gyrA p.Asp94Ala (0.89)	gyrA p.Asp94Ala (0.89)	-	-	-	-	rpsL p.Lys43Arg (0.82)	-	-	-	-	-	-	-	-
+SRR31789293			-	Susceptible	0.0	89.31	57506	0	0	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099153			-	Pre-XDR-TB	2.0	75.66	90443	7	7	rpoB p.Ser450Leu (0.97)	rpoB p.Ser450Leu (0.97)	katG p.Ser315Thr (0.95)	embB p.Met306Leu (0.95)	pncA p.Val139Met (0.86)	gyrB p.Ala504Val (0.97)	gyrB p.Ala504Val (0.97)	-	-	-	-	rpsL p.Lys43Arg (0.93)	-	-	-	-	ethA c.1242delT (0.56)	ethA c.1242delT (0.56)	-	-
+SRR31099250			-	Pre-XDR-TB	0.0	81.72	18495	6	6	rpoB p.Ser450Leu (0.79)	rpoB p.Ser450Leu (0.79)	katG p.Ser315Asn (0.94)	embB p.Met306Val (0.96)	pncA p.Val130Gly (0.95)	gyrA p.Asp94Gly (0.96)	gyrA p.Asp94Gly (0.96)	-	-	-	-	-	-	eis c.-10G>A (0.99)	-	-	-	-	-	-
+SRR31099118	lineage1	lineage1.1.2	-	Susceptible	57.0	90.04	547747	0	67	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099295			-	Pre-XDR-TB	0.0	63.35	5862	6	6	rpoB p.Ser450Leu (0.95)	rpoB p.Ser450Leu (0.95)	katG p.Ser315Thr (0.98)	embB p.Met306Val (0.98)	-	gyrA p.Asp94Ala (1.00)	gyrA p.Asp94Ala (1.00)	-	-	-	-	rpsL p.Lys43Arg (0.94)	-	eis c.-10G>A (0.94)	-	-	-	-	-	-
+SRR31099266			-	Susceptible	0.0	76.75	73168	0	7	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099165			-	Pre-XDR-TB	1.0	70.3	90945	5	6	rpoB p.Ser450Leu (0.97)	rpoB p.Ser450Leu (0.97)	katG p.Ser315Thr (0.96)	embB p.Gly406Ala (0.84), embB p.Met306Ile (0.88)	-	gyrA p.Asp94Gly (0.40)	gyrA p.Asp94Gly (0.40)	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099160	lineage4	lineage4	-	Pre-XDR-TB	1.0	80.12	104939	7	7	rpoB p.Ser450Leu (0.97)	rpoB p.Ser450Leu (0.97)	katG p.Ser315Thr (0.96)	embB p.Asp328Tyr (0.91)	pncA p.Thr76Pro (0.95)	gyrB p.Asn499Thr (0.90)	gyrB p.Asn499Thr (0.90)	-	-	-	-	rpsL p.Lys88Arg (0.85)	rrs n.1484G>T (0.84)	rrs n.1484G>T (0.84)	rrs n.1484G>T (0.84)	-	-	-	-	-
+SRR31099249			-	Pre-XDR-TB	0.0	85.06	28234	7	5	rpoB p.Ser450Leu (0.85)	rpoB p.Ser450Leu (0.85)	katG p.Leu141Phe (0.30)	embB p.Gly406Asp (0.89)	pncA p.Thr100Ile (0.97)	gyrA p.Ala90Val (0.94)	gyrA p.Ala90Val (0.94)	-	-	-	-	-	-	eis c.-10G>A (0.99)	-	-	ethA p.Trp289* (0.87)	ethA p.Trp289* (0.87)	-	-
+SRR31099309	lineage4	lineage4.9	-	Pre-XDR-TB	1.0	86.76	31557	7	5	rpoB p.Ser450Leu (0.95)	rpoB p.Ser450Leu (0.95)	inhA c.-777C>T (0.98), katG p.Ser315Thr (0.97)	embB p.Gln497Arg (0.95)	pncA p.Gly132Ala (0.89)	gyrA p.Asp94Gly (0.98)	gyrA p.Asp94Gly (0.98)	-	-	-	-	rpsL p.Lys43Arg (0.93)	-	-	-	-	inhA c.-777C>T (0.98)	inhA c.-777C>T (0.98)	-	-
+SRR31099179			-	Susceptible	0.0	15.78	942	0	3	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099127	lineage1	lineage1.1.2	-	Susceptible	53.0	91.24	468919	0	70	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099370			-	Pre-XDR-TB	0.0	85.4	131475	7	9	rpoB p.Ser450Leu (0.96)	rpoB p.Ser450Leu (0.96)	katG p.Ser315Thr (0.98)	embB p.Met306Val (0.96)	pncA p.Ala102Pro (0.96)	gyrA p.Ala90Val (0.93)	gyrA p.Ala90Val (0.93)	-	-	-	-	rrs n.513C>T (0.94)	-	-	-	-	ethA p.Gln347* (0.84)	ethA p.Gln347* (0.84)	-	-
+SRR31099292	lineage3	lineage3	-	Pre-XDR-TB	8.0	87.79	56116	2	15	rpoB p.Ser450Leu (0.97)	rpoB p.Ser450Leu (0.97)	-	-	-	gyrA p.Asp94Gly (0.94)	gyrA p.Asp94Gly (0.94)	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099323			-	Pre-XDR-TB	0.0	90.34	155188	5	4	rpoB p.Leu452Pro (0.95)	rpoB p.Leu452Pro (0.95)	katG p.Ser315Thr (0.97)	-	pncA p.Ile133Thr (0.95)	gyrA p.Asp94Tyr (0.98)	gyrA p.Asp94Tyr (0.98)	-	-	-	-	rpsL p.Lys43Arg (0.93)	-	-	-	-	-	-	-	-
+SRR31099299			-	Pre-XDR-TB	3.0	87.47	25103	3	3	rpoB p.Ser450Leu (0.96)	rpoB p.Ser450Leu (0.96)	-	-	-	gyrA p.Ser91Pro (1.00)	gyrA p.Ser91Pro (1.00)	-	-	-	-	rpsL p.Lys43Arg (0.88)	-	-	-	-	-	-	-	-
+SRR31099331			-	Susceptible	0.0	84.75	94589	0	4	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099326			-	MDR-TB	1.0	83.2	100411	5	6	rpoB p.Ser450Leu (0.97)	rpoB p.Ser450Leu (0.97)	katG p.Ser315Thr (0.97)	embB p.Met306Val (0.97)	pncA p.Val139Ala (0.93)	-	-	-	-	-	-	rpsL p.Lys43Arg (0.93)	-	-	-	-	-	-	-	-
+SRR31099173	lineage4	lineage4.9	-	Other	3.0	86.48	105688	1	0	-	-	-	-	-	-	-	-	-	-	rplC p.Cys154Arg (0.98)	-	-	-	-	-	-	-	-	-
+SRR31789300			-	Susceptible	0.0	85.7	34954	0	0	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099254			-	RR-TB	0.0	93.29	11195	2	6	rpoB p.Asp435Val (0.98)	rpoB p.Asp435Val (0.98)	-	-	-	-	-	-	-	-	-	-	-	eis c.-10G>A (0.96)	-	-	-	-	-	-
+SRR31099301			-	Pre-XDR-TB	1.0	94.85	22983	4	4	rpoB p.Ser450Leu (0.96)	rpoB p.Ser450Leu (0.96)	inhA c.-770T>C (0.93), katG p.Ser315Thr (0.94)	-	-	gyrA p.Asp94His (0.96)	gyrA p.Asp94His (0.96)	-	-	-	-	-	-	-	-	-	inhA c.-770T>C (0.93)	inhA c.-770T>C (0.93)	-	-
+SRR31099327	lineage4	lineage4.3.3	-	Susceptible	8.0	88.18	184454	0	9	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099166			-	XDR-TB	0.0	52.51	35293	5	6	rpoB p.His445Asn (0.95), rpoB p.Ser493Leu (0.95)	rpoB p.His445Asn (0.95)	-	embB p.Met306Ile (0.83)	-	gyrA p.Asp94Gly (0.99)	gyrA p.Asp94Gly (0.99)	-	-	-	rrl n.2814G>T (0.94)	-	-	-	-	-	-	-	-	-
+SRR31099128			-	RR-TB	0.0	45.4	72722	1	7	rpoB p.His445Asn (0.93)	rpoB p.His445Asn (0.93)	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099325	lineage4	lineage4	-	RR-TB	9.0	86.04	70128	1	4	rpoB p.Ser450Leu (0.82)	rpoB p.Ser450Leu (0.82)	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099163			-	Pre-XDR-TB	2.0	65.76	89057	6	7	rpoB p.Ser450Leu (0.97)	rpoB p.Ser450Leu (0.97)	katG p.Ser315Thr (0.94)	embB p.Asp354Ala (0.98), embB p.Met306Ile (0.82)	-	gyrA p.Asp94Gly (0.97)	gyrA p.Asp94Gly (0.97)	-	-	-	-	rpsL p.Lys88Thr (0.97)	-	-	-	-	-	-	-	-
+SRR31099239			-	Susceptible	0.0	12.69	25549	0	5	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099371			-	Pre-XDR-TB	0.0	90.69	10883	6	9	rpoB p.Ser450Leu (0.98)	rpoB p.Ser450Leu (0.98)	katG p.Ser315Thr (0.95)	embB p.Met306Val (0.98)	pncA p.Ala102Pro (0.98)	gyrA p.Ala90Val (0.93)	gyrA p.Ala90Val (0.93)	-	-	-	-	-	-	-	-	-	ethA p.Gln347* (0.91)	ethA p.Gln347* (0.91)	-	-
+SRR31099324	lineage2	lineage2.2.1.1	-	MDR-TB	6.0	86.11	102667	4	14	rpoB p.Leu452Pro (0.91)	rpoB p.Leu452Pro (0.91)	katG p.Ser315Thr (0.97)	-	-	-	-	-	-	-	-	rpsL p.Lys43Arg (0.90)	rrs n.1401A>G (0.76)	rrs n.1401A>G (0.76)	rrs n.1401A>G (0.76)	-	-	-	-	-
+SRR31099156			-	RR-TB	2.0	60.17	95111	1	9	rpoB p.Ser450Leu (0.95)	rpoB p.Ser450Leu (0.95)	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099261			-	Susceptible	0.0	66.65	84669	0	9	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099120	lineage1	lineage1.1.3.1	-	Susceptible	51.0	86.6	426021	0	68	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31789291			-	Susceptible	0.0	87.63	26217	0	0	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099347			-	Susceptible	0.0	55.02	54764	0	4	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099265			-	Susceptible	2.0	83.35	112085	0	2	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099364	lineage1	lineage1.1.2	-	Susceptible	24.0	84.69	211501	0	66	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099358			-	Susceptible	0.0	75.98	29820	0	6	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099244			-	MDR-TB	0.0	82.43	20584	2	10	rpoB p.His445Leu (0.98)	rpoB p.His445Leu (0.98)	inhA c.-777C>T (0.84)	-	-	-	-	-	-	-	-	-	-	-	-	-	inhA c.-777C>T (0.84)	inhA c.-777C>T (0.84)	-	-
+SRR31099360			-	Susceptible	0.0	20.49	7563	0	53	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099170			-	Pre-XDR-TB	0.0	92.2	18441	7	4	rpoB p.Ser450Leu (0.97)	rpoB p.Ser450Leu (0.97)	katG p.Ser315Thr (0.96)	embB p.Met306Val (0.97)	pncA p.Leu120Arg (0.99)	gyrA p.Asp94Tyr (0.96)	gyrA p.Asp94Tyr (0.96)	-	-	-	-	rpsL p.Lys43Arg (0.93)	rrs n.1401A>G (1.00)	rrs n.1401A>G (1.00)	rrs n.1401A>G (1.00)	-	-	-	-	-
+SRR31099248			-	MDR-TB	0.0	79.45	27552	3	9	rpoB p.Leu452Pro (0.84)	rpoB p.Leu452Pro (0.84)	katG p.Ser315Asn (0.93)	-	pncA p.Ala28Asp (0.93)	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099209			-	XDR-TB	0.0	83.81	51819	5	7	rpoB p.Leu430Pro (0.93)	rpoB p.Leu430Pro (0.93)	inhA c.-777C>T (0.99)	embB p.Met306Ile (0.90)	-	gyrA p.Ala90Val (0.95)	gyrA p.Ala90Val (0.95)	-	-	-	rplC p.Cys154Arg (0.97)	-	-	-	-	-	inhA c.-777C>T (0.99)	inhA c.-777C>T (0.99)	-	-
+SRR31099290			-	XDR-TB	1.0	84.79	79144	4	8	rpoB p.Leu430Pro (0.89)	rpoB p.Leu430Pro (0.89)	katG p.Ser315Thr (0.94)	-	-	gyrA p.Ser91Pro (0.98)	gyrA p.Ser91Pro (0.98)	mmpR5 p.Leu117Arg (0.98)	-	-	-	-	-	-	-	mmpR5 p.Leu117Arg (0.98)	-	-	-	-
+SRR31099310			-	Pre-XDR-TB	2.0	91.87	52374	5	5	rpoB p.Ser450Leu (0.96)	rpoB p.Ser450Leu (0.96)	katG p.Ser315Thr (0.95)	embB p.Met306Val (0.96)	-	gyrA p.Asp94Ala (0.98)	gyrA p.Asp94Ala (0.98)	-	-	-	-	rpsL p.Lys43Arg (0.92)	-	-	-	-	-	-	-	-
+SRR31099119	lineage1	lineage1.1.2	-	Susceptible	49.0	91.3	454614	0	69	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099313			-	Pre-XDR-TB	0.0	90.81	28001	6	5	rpoB p.Ser450Leu (0.96)	rpoB p.Ser450Leu (0.96)	katG p.Ser315Thr (0.97)	embB p.Met306Val (0.96)	pncA p.Val139Ala (0.94)	gyrA p.Asp94His (0.97)	gyrA p.Asp94His (0.97)	-	-	-	-	rpsL p.Lys43Arg (0.91)	-	-	-	-	-	-	-	-
+SRR31099231			-	Pre-XDR-TB	0.0	91.85	152734	7	5	rpoB p.Ser450Leu (0.96)	rpoB p.Ser450Leu (0.96)	katG p.Ser315Thr (0.97)	embB p.Met306Val (0.95)	pncA p.Ser104Ile (0.95)	gyrA p.Asp94His (0.96), gyrB p.Glu501Asp (0.50)	gyrA p.Asp94His (0.96), gyrB p.Glu501Asp (0.50)	-	-	-	-	rpsL p.Lys43Arg (0.91)	-	-	-	-	-	-	-	-
+SRR31099167			-	Pre-XDR-TB	0.0	59.35	55748	4	6	rpoB p.His445Asn (0.95), rpoB p.Ser493Leu (0.92)	rpoB p.His445Asn (0.95)	-	embB p.Met306Ile (0.81)	-	gyrA p.Asp94Gly (0.99)	gyrA p.Asp94Gly (0.99)	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099125			-	MDR-TB	0.0	92.34	7387	5	8	rpoB p.Ser450Trp (0.97)	rpoB p.Ser450Trp (0.97)	katG p.Ser315Thr (1.00)	embB p.Met306Ile (0.96)	pncA p.Val155Gly (0.95)	-	-	-	-	-	-	-	rrs n.1401A>G (1.00)	rrs n.1401A>G (1.00)	rrs n.1401A>G (1.00)	-	-	-	-	-
+SRR31099121	lineage4	lineage4.1.2.1	-	Other	88.0	94.18	641031	1	27	-	-	-	-	-	gyrA p.Ala90Val (0.77)	gyrA p.Ala90Val (0.77)	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099336			-	MDR-TB	0.0	67.38	55280	5	8	rpoB p.Leu452Pro (0.94)	rpoB p.Leu452Pro (0.94)	katG p.Ser315Thr (0.98)	embB p.Met306Leu (0.94)	pncA p.Asp63Gly (0.96)	-	-	-	-	-	-	rrs n.514A>C (0.95)	-	-	-	-	-	-	-	-
+SRR31099157			-	MDR-TB	2.0	77.72	85776	2	9	rpoB p.Leu452Pro (0.93)	rpoB p.Leu452Pro (0.93)	katG p.Ser315Thr (0.96)	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099318			-	Pre-XDR-TB	1.0	67.41	84478	4	7	rpoB p.Ser450Leu (0.97)	rpoB p.Ser450Leu (0.97)	katG p.Ser315Thr (0.99)	embB p.Met306Val (0.94)	-	gyrA p.Ala90Val (0.93)	gyrA p.Ala90Val (0.93)	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099251			-	Other	0.0	74.85	20530	2	9	-	-	-	-	-	gyrA p.Asp94Gly (0.97)	gyrA p.Asp94Gly (0.97)	-	-	-	-	-	rrs n.1401A>G (0.91)	rrs n.1401A>G (0.91)	rrs n.1401A>G (0.91)	-	-	-	-	-
+SRR31099116	lineage1	lineage1.1.2	-	Susceptible	66.0	87.49	570106	0	70	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099123	lineage4	lineage4.1.2.1	-	Susceptible	35.0	86.58	359610	0	26	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099113			-	Susceptible	0.0	0.04	266	0	0	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099359			-	Susceptible	0.0	71.95	100218	0	5	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099240			-	MDR-TB	0.0	80.59	32073	3	9	rpoB p.His445Asn (0.96)	rpoB p.His445Asn (0.96)	katG p.Ser315Thr (0.95)	-	-	-	-	-	-	-	-	-	rrs n.1401A>G (0.90)	rrs n.1401A>G (0.90)	rrs n.1401A>G (0.90)	-	-	-	-	-
+SRR31099291			-	Pre-XDR-TB	3.0	90.13	40789	6	6	rpoB p.Ser450Leu (0.94)	rpoB p.Ser450Leu (0.94)	katG p.Ser315Thr (0.96)	embB p.Met306Ile (0.86)	pncA p.Cys14Gly (0.96)	gyrA p.Asp94Asn (0.97)	gyrA p.Asp94Asn (0.97)	-	-	-	-	rpsL p.Lys43Arg (0.92)	-	-	-	-	-	-	-	-
+SRR31789298			-	Susceptible	0.0	92.02	10684	0	0	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099159			-	XDR-TB	0.0	89.39	7151	4	3	rpoB p.Leu430Pro (0.95)	rpoB p.Leu430Pro (0.95)	inhA c.-777C>T (0.99)	-	-	gyrA p.Ala90Val (0.98)	gyrA p.Ala90Val (0.98)	-	-	-	rplC p.Cys154Arg (0.98)	-	-	-	-	-	inhA c.-777C>T (0.99)	inhA c.-777C>T (0.99)	-	-
+SRR31099184			-	HR-TB	0.0	26.33	7024	2	3	-	-	inhA c.-777C>T (0.97)	-	-	-	-	-	-	-	-	rpsL p.Lys43Arg (0.93)	-	-	-	-	inhA c.-777C>T (0.97)	inhA c.-777C>T (0.97)	-	-
+SRR31099246			-	Pre-XDR-TB	0.0	74.34	21603	4	14	rpoB p.His445Asn (0.96)	rpoB p.His445Asn (0.96)	-	-	pncA p.Gln141Pro (0.92)	gyrA p.Ala90Val (0.94)	gyrA p.Ala90Val (0.94)	-	-	-	-	-	rrs n.1401A>G (0.92)	rrs n.1401A>G (0.92)	rrs n.1401A>G (0.92)	-	-	-	-	-
+SRR31099272			-	Susceptible	0.0	75.72	51669	0	7	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099176			-	MDR-TB	4.0	73.62	111313	5	12	rpoB p.Ser450Leu (0.96)	rpoB p.Ser450Leu (0.96)	inhA c.-777C>T (0.97), katG p.Ser315Thr (0.97)	embB p.Met306Ile (0.82)	-	-	-	-	-	-	-	-	-	eis c.-10G>A (0.97)	-	-	inhA c.-777C>T (0.97)	inhA c.-777C>T (0.97)	-	-
+SRR31099348			-	Susceptible	0.0	72.36	38878	0	7	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31789296			-	Susceptible	0.0	85.48	49540	0	0	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099172			-	Other	7.0	78.7	157727	1	13	-	-	-	-	-	gyrA p.Asp94Asn (0.79)	gyrA p.Asp94Asn (0.79)	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099180			-	Susceptible	0.0	41.25	4709	0	5	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099317			-	Other	1.0	74.11	18682	1	0	-	-	-	-	-	-	-	-	-	-	rplC p.Cys154Arg (0.96)	-	-	-	-	-	-	-	-	-
+SRR31099269			-	HR-TB	0.0	14.75	36347	2	9	-	-	inhA c.-777C>T (0.37), katG p.Ser315Thr (0.31)	-	-	-	-	-	-	-	-	-	-	-	-	-	inhA c.-777C>T (0.37)	inhA c.-777C>T (0.37)	-	-
+SRR31099247			-	Pre-XDR-TB	0.0	83.37	20593	3	5	rpoB p.Ser450Leu (0.83)	rpoB p.Ser450Leu (0.83)	-	embB p.Gly406Ala (0.74)	-	gyrA p.Ala90Val (0.94)	gyrA p.Ala90Val (0.94)	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099306	lineage4	lineage4	-	Pre-XDR-TB	4.0	88.17	47955	6	3	rpoB p.Gln432Leu (0.99)	rpoB p.Gln432Leu (0.99)	katG p.Ser315Thr (0.93)	embB p.Met306Ile (0.95)	pncA c.-11A>G (0.99)	gyrA p.Asp94Gly (0.99)	gyrA p.Asp94Gly (0.99)	-	-	-	-	rpsL p.Lys43Arg (0.89)	-	-	-	-	-	-	-	-
+SRR31099343			-	Susceptible	1.0	75.05	131050	0	6	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099366	lineage2	lineage2.2.1	-	MDR-TB	9.0	85.31	130870	6	14	rpoB p.Ser450Leu (0.49)	rpoB p.Ser450Leu (0.49)	inhA c.-777C>T (0.55), katG p.Ser315Thr (0.90)	embB p.Gln497Arg (0.54)	pncA p.Gly132Ala (0.49)	-	-	-	-	-	-	rpsL p.Lys43Arg (0.89)	-	-	-	-	inhA c.-777C>T (0.55)	inhA c.-777C>T (0.55)	-	-
+SRR31099155	lineage1	lineage1.1.2	-	MDR-TB	30.0	90.32	289723	4	70	rpoB p.Leu430Pro (0.89)	rpoB p.Leu430Pro (0.89)	katG p.Ser315Thr (0.96)	embB p.Met306Ile (0.98)	pncA p.Val139Ala (0.90)	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099142			-	Other	0.0	44.24	26054	1	8	-	-	-	-	pncA p.His57Asp (0.98)	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099341			-	Pre-XDR-TB	0.0	46.31	5235	6	4	rpoB p.Ser450Leu (0.94)	rpoB p.Ser450Leu (0.94)	katG p.Ser315Thr (0.94)	embB p.Met306Val (0.83)	pncA p.Thr142Ala (0.81)	gyrA p.Asp94Gly (0.98)	gyrA p.Asp94Gly (0.98)	-	-	-	-	rpsL p.Lys43Arg (0.87)	-	-	-	-	-	-	-	-
+SRR31099263			-	Susceptible	0.0	64.74	86407	0	9	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099352			-	Susceptible	0.0	65.76	43223	0	5	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099332			-	Susceptible	1.0	72.75	96240	0	7	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099175	lineage4	lineage4	-	Other	4.0	83.42	157226	1	4	-	-	-	-	-	-	-	-	-	-	rplC p.Cys154Arg (0.97)	-	-	-	-	-	-	-	-	-
+SRR31099368	lineage4	lineage4	-	Pre-XDR-TB	2.0	87.95	32322	5	3	rpoB p.Ser450Leu (0.95)	rpoB p.Ser450Leu (0.95)	inhA c.-777C>T (0.96), katG p.Ser315Thr (0.94)	embB p.Gln497Lys (0.88)	-	gyrA p.Asp94Gly (0.99)	gyrA p.Asp94Gly (0.99)	-	-	-	-	-	-	-	-	-	inhA c.-777C>T (0.96)	inhA c.-777C>T (0.96)	-	-
+SRR31099233			-	HR-TB	0.0	62.31	15460	1	5	-	-	katG p.Ser315Thr (1.00)	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099242			-	Pre-XDR-TB	0.0	80.95	41945	6	12	rpoB p.Leu430Pro (0.98)	rpoB p.Leu430Pro (0.98)	inhA c.-777C>T (0.83)	embB p.Met306Ile (0.91)	-	gyrA p.Ala90Val (0.95)	gyrA p.Ala90Val (0.95)	-	-	-	-	rrs n.514A>C (0.95)	rrs n.1401A>G (0.97)	rrs n.1401A>G (0.97)	rrs n.1401A>G (0.97)	-	inhA c.-777C>T (0.83)	inhA c.-777C>T (0.83)	-	-
+SRR31099245			-	HR-TB	0.0	89.17	30334	2	3	-	-	katG p.Ser315Asn (0.93)	-	-	-	-	-	-	-	-	gid p.Ser70Asn (0.90)	-	-	-	-	-	-	-	-
+SRR31099363			-	Pre-XDR-TB	3.0	76.31	116762	6	7	rpoB p.Ser450Leu (0.96)	rpoB p.Ser450Leu (0.96)	katG p.Ser315Thr (0.97)	embB p.Met306Ile (0.93)	pncA p.Val139Ala (0.95)	gyrA p.Ala90Val (0.93)	gyrA p.Ala90Val (0.93)	-	-	-	-	rpsL p.Lys43Arg (0.92)	-	-	-	-	-	-	-	-
+SRR31789301			-	Susceptible	0.0	85.78	48809	0	0	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099154			-	MDR-TB	3.0	73.07	121980	4	12	rpoB p.Ser450Leu (0.95)	rpoB p.Ser450Leu (0.95)	katG p.Ser315Thr (0.97)	embB p.Met306Ile (0.87)	-	-	-	-	-	-	-	-	-	-	-	-	ethA c.752dupG (0.27)	ethA c.752dupG (0.27)	-	-
+SRR31099258			-	HR-TB	0.0	59.39	56070	2	7	-	-	katG p.Ser315Thr (0.95)	-	-	-	-	-	-	-	-	-	-	-	-	-	ethA p.Gly413Asp (0.89)	-	-	-
+SRR31099353			-	HR-TB	0.0	82.24	87188	1	1	-	-	katG p.Ser315Thr (0.95)	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099181			-	Pre-XDR-TB	0.0	93.46	11215	7	4	rpoB p.Ser450Leu (0.98)	rpoB p.Ser450Leu (0.98)	katG p.Ser315Thr (0.96)	embB p.Met306Val (0.97)	pncA p.Ser104Ile (0.96)	gyrA p.Asp94His (0.96), gyrB p.Glu501Asp (0.52)	gyrA p.Asp94His (0.96), gyrB p.Glu501Asp (0.52)	-	-	-	-	rpsL p.Lys43Arg (0.93)	-	-	-	-	-	-	-	-
+SRR31099337			-	XDR-TB	0.0	87.17	81016	4	6	rpoB p.Ser450Leu (0.97)	rpoB p.Ser450Leu (0.97)	katG p.Ser315Thr (0.96)	-	-	gyrA p.Asp94Ala (0.97)	gyrA p.Asp94Ala (0.97)	-	-	-	rplC p.Cys154Arg (0.94)	-	-	-	-	-	-	-	-	-
+SRR31099339			-	XDR-TB	0.0	88.29	192882	6	7	rpoB p.Asp435Val (0.97)	rpoB p.Asp435Val (0.97)	katG p.Ser315Thr (0.96)	embB p.Met306Val (0.96)	-	gyrA p.Ala90Val (0.91)	gyrA p.Ala90Val (0.91)	mmpR5 p.Ala36Val (0.43)	-	-	-	rpsL p.Lys88Arg (0.75)	-	-	-	mmpR5 p.Ala36Val (0.43)	-	-	-	-
+SRR31099164	lineage4	lineage4.9	-	MDR-TB	2.0	68.09	91676	6	8	rpoB p.Asp435Gly (0.96), rpoB p.Leu430Arg (0.97), rpoB p.Ser431Thr (0.98)	rpoB p.Asp435Gly (0.96), rpoB p.Leu430Arg (0.97), rpoB p.Ser431Thr (0.98)	katG p.Ser315Thr (0.98)	embB p.Gly406Ala (0.91)	-	-	-	-	-	-	-	rpsL p.Lys43Arg (0.90)	-	-	-	-	-	-	-	-
+SRR31099338			-	XDR-TB	0.0	87.82	67466	5	6	rpoB p.Ser450Leu (0.94)	rpoB p.Ser450Leu (0.94)	katG p.Ser315Thr (0.96)	-	-	gyrA p.Asp94Ala (0.98)	gyrA p.Asp94Ala (0.98)	-	-	-	rplC p.Cys154Arg (0.93)	-	rrs n.1401A>G (0.39)	rrs n.1401A>G (0.39)	rrs n.1401A>G (0.39)	-	-	-	-	-
+SRR31099298	lineage2	lineage2.2.1	-	Pre-XDR-TB	4.0	91.65	48969	9	6	rpoB p.Asp435Tyr (0.93), rpoB p.Met434Ile (0.44)	rpoB p.Asp435Tyr (0.93), rpoB p.Met434Ile (0.44)	inhA c.-777C>T (0.97), katG p.Ser315Thr (0.94)	embB p.Gln497Arg (0.99)	pncA p.Thr160Ala (0.99)	gyrA p.Asp94Gly (0.99)	gyrA p.Asp94Gly (0.99)	-	-	-	-	rpsL p.Lys43Arg (0.93)	-	-	-	-	ethA c.-11A>G (0.94), inhA c.-777C>T (0.97)	inhA c.-777C>T (0.97)	-	-
+SRR31099312			-	Pre-XDR-TB	0.0	33.56	2295	5	5	rpoB p.Ser450Leu (0.96)	rpoB p.Ser450Leu (0.96)	-	embB p.Met306Val (0.97)	pncA p.Gly108Arg (0.86)	gyrA p.Asp94Ala (1.00)	gyrA p.Asp94Ala (1.00)	-	-	-	-	rpsL p.Lys43Arg (1.00)	-	-	-	-	-	-	-	-
+SRR31099300			-	Pre-XDR-TB	1.0	60.4	15482	7	4	rpoB p.Ser450Leu (0.96)	rpoB p.Ser450Leu (0.96)	inhA c.-777C>T (0.97), katG p.Ser315Thr (0.96)	embB p.Gln497Arg (0.88)	pncA p.Gly132Ala (0.88)	gyrA p.Asp94Gly (0.98)	gyrA p.Asp94Gly (0.98)	-	-	-	-	rpsL p.Lys43Arg (0.93)	-	-	-	-	inhA c.-777C>T (0.97)	inhA c.-777C>T (0.97)	-	-
+SRR31099262			-	Susceptible	0.0	74.24	99314	0	7	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-
+SRR31099305			-	MDR-TB	0.0	81.31	28825	3	3	rpoB p.Asp435Val (0.99)	rpoB p.Asp435Val (0.99)	katG p.Ser315Thr (0.95)	-	-	-	-	-	-	-	-	gid p.Pro75Arg (0.90)	-	-	-	-	-	-	-	-
+SRR31099321			-	MDR-TB	4.0	72.18	94904	3	10	rpoB p.His445Asn (0.97)	rpoB p.His445Asn (0.97)	katG p.Ser315Thr (0.95)	-	-	-	-	-	-	-	-	-	rrs n.1401A>G (0.89)	rrs n.1401A>G (0.89)	rrs n.1401A>G (0.89)	-	-	-	-	-
+SRR31099192			-	Pre-XDR-TB	0.0	90.12	7210	8	6	rpoB p.Asp435Tyr (0.95)	rpoB p.Asp435Tyr (0.95)	katG p.Ser315Thr (1.00)	embB p.Gly406Ala (0.83), embB p.Met306Ile (0.90)	pncA p.Gln10Lys (0.99)	gyrA p.Asp94Tyr (0.99)	gyrA p.Asp94Tyr (0.99)	-	-	-	-	gid p.Glu92* (0.88)	-	-	-	-	ethA p.Tyr50* (1.00)	ethA p.Tyr50* (1.00)	-	-

@@ -1,0 +1,10 @@
+data/
+results/tbprofiler/bam/
+results/tbprofiler/vcf/
+results/tbprofiler/results/
+# Table longue de ~35 Mo, regenerable avec `tb-profiler collate`
+results/collated.variants.txt
+logs/
+*.fastq.gz
+*.bam*
+__pycache__/
